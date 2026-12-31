@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+	package="@QENESIS_PACKAGE@"
+	android:versionCode="@QENESIS_VERSION_CODE@"
+	android:versionName="@QENESIS_VERSION_NAME@"
+	android:installLocation="auto">
+
+	<uses-sdk android:minSdkVersion="@QENESIS_MIN_SDK@" android:targetSdkVersion="@QENESIS_TARGET_SDK@" />
+
+	<uses-feature android:glEsVersion="0x00030000" android:required="true" />
+	<uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+	<uses-feature android:name="android.hardware.gamepad" android:required="false" />
+	<uses-feature android:name="android.hardware.usb.host" android:required="false" />
+	<uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+
+	<uses-permission android:name="android.permission.INTERNET" />
+	<uses-permission android:name="android.permission.VIBRATE" />
+
+	<application android:label="@QENESIS_LABEL@"@QENESIS_ICON_ATTRIBUTE@
+		android:allowBackup="true"
+		android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+		android:hardwareAccelerated="true"
+		android:extractNativeLibs="false">
+		<activity android:name="@QENESIS_ACTIVITY@"
+			android:label="@QENESIS_LABEL@"
+			android:alwaysRetainTaskState="true"
+			android:launchMode="singleInstance"
+			android:screenOrientation="@QENESIS_ORIENTATION@"
+			android:configChanges="layoutDirection|locale|fontScale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation"
+			android:preferMinimalPostProcessing="true"
+			android:exported="true">
+			<meta-data android:name="org.qenesis.fullscreen" android:value="@QENESIS_FULLSCREEN@" />
+			<intent-filter>
+				<action android:name="android.intent.action.MAIN" />
+				<category android:name="android.intent.category.LAUNCHER" />
+			</intent-filter>
+			@QENOMJ_LAYOUT_LINKS@
+		</activity>
+		<provider android:name="org.qenesis.app.QenesisFileProvider"
+			android:authorities="@QENESIS_PACKAGE@.qenesis.share"
+			android:exported="false"
+			android:grantUriPermissions="true" />
+	</application>
+</manifest>

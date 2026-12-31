@@ -1,0 +1,1129 @@
+{
+ "lang": "ru",
+ "translations": [
+  {
+   "key": "Graphics:",
+   "value": "Графика:"
+  },
+  {
+   "key": "Low",
+   "value": "Низкая"
+  },
+  {
+   "key": "High",
+   "value": "Высокая"
+  },
+  {
+   "key": "Windowed",
+   "value": "В окне"
+  },
+  {
+   "key": "Fullscreen",
+   "value": "На весь экран"
+  },
+  {
+   "key": "Sounds:",
+   "value": "Звуки:"
+  },
+  {
+   "key": "(graphics changes after restart)",
+   "value": "(графика изменится после перезапуска)"
+  },
+  {
+   "key": "Save your progress before exiting?",
+   "value": "Сохранить прогресс перед выходом?"
+  },
+  {
+   "key": "Save and exit",
+   "value": "Сохранить и выйти"
+  },
+  {
+   "key": "Exit without saving",
+   "value": "Выйти без сохранения"
+  },
+  {
+   "key": "Cancel",
+   "value": "Отмена"
+  },
+  {
+   "key": "Could not save your progress.",
+   "value": "Не удалось сохранить прогресс."
+  },
+  {
+   "key": "Previous track",
+   "value": "Предыдущая композиция"
+  },
+  {
+   "key": "Play music",
+   "value": "Включить музыку"
+  },
+  {
+   "key": "Stop music",
+   "value": "Остановить музыку"
+  },
+  {
+   "key": "Next track",
+   "value": "Следующая композиция"
+  },
+  {
+   "key": "(difficulty for a new game)",
+   "value": "(сложность при начале новой игры)"
+  },
+  {
+   "key": "32 Columns",
+   "value": "32 Колонны"
+  },
+  {
+   "key": "4 Winds",
+   "value": "4 Ветра"
+  },
+  {
+   "key": "ABOUT OH MAH JONG",
+   "value": "ОБ ИГРЕ \"OH MAH JONG\""
+  },
+  {
+   "key": "Altar",
+   "value": "Алтарь"
+  },
+  {
+   "key": "Apply settings",
+   "value": "Применить настройки"
+  },
+  {
+   "key": "Auto",
+   "value": "Авто"
+  },
+  {
+   "key": "Auto camera:",
+   "value": "Автокамера:"
+  },
+  {
+   "key": "Bat",
+   "value": "Летучая мышь"
+  },
+  {
+   "key": "Camera:",
+   "value": "Камера:"
+  },
+  {
+   "key": "Classic",
+   "value": "Классика"
+  },
+  {
+   "key": "Default",
+   "value": "По-умолчанию"
+  },
+  {
+   "key": "Difficulty:",
+   "value": "Сложность:"
+  },
+  {
+   "key": "Easy",
+   "value": "Легко"
+  },
+  {
+   "key": "FAILURE",
+   "value": "НЕУДАЧА"
+  },
+  {
+   "key": "Flowers",
+   "value": "Цветы"
+  },
+  {
+   "key": "Galaxy",
+   "value": "Галактика"
+  },
+  {
+   "key": "Hard",
+   "value": "Сложно"
+  },
+  {
+   "key": "Helios",
+   "value": "Гелиос"
+  },
+  {
+   "key": "It can be solved. We checked.",
+   "value": "Не сдавайтесь. Решение есть. Мы проверяли."
+  },
+  {
+   "key": "Language:",
+   "value": "Язык:"
+  },
+  {
+   "key": "Large",
+   "value": "Большое"
+  },
+  {
+   "key": "Large x2",
+   "value": "Большое x2"
+  },
+  {
+   "key": "Large x3",
+   "value": "Большое x3"
+  },
+  {
+   "key": "Layout:",
+   "value": "Раскладка:"
+  },
+  {
+   "key": "Loading",
+   "value": "Загрузка"
+  },
+  {
+   "key": "Mahjong",
+   "value": "Маджонг"
+  },
+  {
+   "key": "Manual",
+   "value": "Ручная"
+  },
+  {
+   "key": "Maya",
+   "value": "Майя"
+  },
+  {
+   "key": "Medium",
+   "value": "Среднее"
+  },
+  {
+   "key": "Medium x2",
+   "value": "Среднее x2"
+  },
+  {
+   "key": "Medium x3",
+   "value": "Среднее x3"
+  },
+  {
+   "key": "Mode:",
+   "value": "Режим:"
+  },
+  {
+   "key": "Music:",
+   "value": "Музыка:"
+  },
+  {
+   "key": "Neo",
+   "value": "Нео"
+  },
+  {
+   "key": "New Year",
+   "value": "Новый год"
+  },
+  {
+   "key": "No Music",
+   "value": "Без музыки"
+  },
+  {
+   "key": "Off",
+   "value": "Выкл."
+  },
+  {
+   "key": "Pirates",
+   "value": "Пираты"
+  },
+  {
+   "key": "Play again",
+   "value": "Играть снова"
+  },
+  {
+   "key": "Possible moves:",
+   "value": "Возможные ходы:"
+  },
+  {
+   "key": "Relaxing",
+   "value": "Отдых"
+  },
+  {
+   "key": "Retry",
+   "value": "С начала"
+  },
+  {
+   "key": "Robot",
+   "value": "Робот"
+  },
+  {
+   "key": "Room",
+   "value": "Комната"
+  },
+  {
+   "key": "New Year's Eve",
+   "value": "Новогодняя ночь"
+  },
+  {
+   "key": "Room Cubemap",
+   "value": "Комната (куб)"
+  },
+  {
+   "key": "Scene:",
+   "value": "Сцена:"
+  },
+  {
+   "key": "SETTINGS",
+   "value": "НАСТРОЙКИ"
+  },
+  {
+   "key": "Shield",
+   "value": "Щит и меч"
+  },
+  {
+   "key": "Shisen-Sho",
+   "value": "Сисэн-сё"
+  },
+  {
+   "key": "Shisen-Sho with gravity",
+   "value": "Сисэн-сё с гравитацией"
+  },
+  {
+   "key": "Slight",
+   "value": "Умеренная"
+  },
+  {
+   "key": "Small",
+   "value": "Малое"
+  },
+  {
+   "key": "Small x2",
+   "value": "Малое x2"
+  },
+  {
+   "key": "Small x3",
+   "value": "Малое x3"
+  },
+  {
+   "key": "Strong",
+   "value": "Сильная"
+  },
+  {
+   "key": "The Turtle",
+   "value": "Черепаха"
+  },
+  {
+   "key": "Tile theme:",
+   "value": "Тема плиток:"
+  },
+  {
+   "key": "Tiles to remove:",
+   "value": "Убрано плиток:"
+  },
+  {
+   "key": "Try another seed",
+   "value": "Другой вариант"
+  },
+  {
+   "key": "VICTORY",
+   "value": "ПОБЕДА"
+  },
+  {
+   "key": "Weak",
+   "value": "Слабая"
+  },
+  {
+   "key": "about_text",
+   "value": "Версия {version}\\nВоссоздание игры OGS Mahjong 1.0 от команды OpenGameStudio.\\n\\nРазработчики:\\nИван \"KaiSD\" Корыстин, Михаил \"kornerr\" Капелько\\n\\nКоманда оригинальной OGS Mahjong:\\n3D модели: Антон Чернов и Тимур Маликин. Используются здесь с благодарностью.\\n\\nМузыка: Kevin MacLeod (CC BY 4.0)\\nЗвуки: junggle, Wolfsinger, FreqMan (CC BY 4.0), KorgMS2000B\\nСделано на Qenesis 0.5, Haxe и Heaps.\\n\\nКод: MIT. Оригинальный контент: CC BY 4.0.\\nНа ресурсы третьих лиц действуют их собственные лицензии.\\n\\nКонфиденциальность: игра не собирает личные данные. Настройки, статистика и раскладки хранятся на вашем устройстве."
+  },
+  {
+   "key": "NEW VERSION AVAILABLE",
+   "value": "ДОСТУПНА НОВАЯ ВЕРСИЯ"
+  },
+  {
+   "key": "Version (0) is available. You have version (1).",
+   "value": "Доступна версия (0). У вас установлена версия (1)."
+  },
+  {
+   "key": "Download",
+   "value": "Скачать"
+  },
+  {
+   "key": "Later",
+   "value": "Позже"
+  },
+  {
+   "key": "Layout creator",
+   "value": "Редактор раскладок"
+  },
+  {
+   "key": "New layout",
+   "value": "Новая раскладка"
+  },
+  {
+   "key": "Untitled layout",
+   "value": "Безымянная раскладка"
+  },
+  {
+   "key": "Tool: Place",
+   "value": "Режим: ставить"
+  },
+  {
+   "key": "Tool: Remove",
+   "value": "Режим: убирать"
+  },
+  {
+   "key": "Clear",
+   "value": "Очистить"
+  },
+  {
+   "key": "Tiles:",
+   "value": "Плиток:"
+  },
+  {
+   "key": "Play",
+   "value": "Играть"
+  },
+  {
+   "key": "Save",
+   "value": "Сохранить"
+  },
+  {
+   "key": "SAVE LAYOUT",
+   "value": "СОХРАНЕНИЕ РАСКЛАДКИ"
+  },
+  {
+   "key": "My Layouts",
+   "value": "Мои раскладки"
+  },
+  {
+   "key": "Import layout",
+   "value": "Импортировать"
+  },
+  {
+   "key": "Layout preview",
+   "value": "Просмотр раскладки"
+  },
+  {
+   "key": "Save a copy",
+   "value": "Сохранить копию"
+  },
+  {
+   "key": "Edit geometry",
+   "value": "Редактировать позиции"
+  },
+  {
+   "key": "This opens a new draft with the same tile positions. The game will deal tiles using the current difficulty rules.",
+   "value": "Откроется новый черновик с теми же позициями плиток. Игра раздаст плитки по правилам выбранного уровня сложности."
+  },
+  {
+   "key": "Could not open the layout. (0)",
+   "value": "Не удалось открыть раскладку. (0)"
+  },
+  {
+   "key": "Save As...",
+   "value": "Сохранить как..."
+  },
+  {
+   "key": "Export layout...",
+   "value": "Экспортировать раскладку..."
+  },
+  {
+   "key": "Share layout...",
+   "value": "Поделиться раскладкой..."
+  },
+  {
+   "key": "Share layout",
+   "value": "Поделиться раскладкой"
+  },
+  {
+   "key": "Share",
+   "value": "Поделиться"
+  },
+  {
+   "key": "Paste code...",
+   "value": "Вставить код..."
+  },
+  {
+   "key": "Layout code copied.",
+   "value": "Код раскладки скопирован."
+  },
+  {
+   "key": "Share link",
+   "value": "Поделиться ссылкой"
+  },
+  {
+   "key": "Share code",
+   "value": "Поделиться кодом"
+  },
+  {
+   "key": "Copy link",
+   "value": "Копировать ссылку"
+  },
+  {
+   "key": "Scan with another device.",
+   "value": "Отсканируйте другим устройством."
+  },
+  {
+   "key": "This layout link is too long for a QR code.",
+   "value": "Ссылка на раскладку слишком длинная для QR-кода."
+  },
+  {
+   "key": "Layout link copied.",
+   "value": "Ссылка на раскладку скопирована."
+  },
+  {
+   "key": "The text could not be copied.",
+   "value": "Не удалось скопировать текст."
+  },
+  {
+   "key": "The layout could not be shared. (0)",
+   "value": "Не удалось поделиться раскладкой. (0)"
+  },
+  {
+   "key": "The layout code is too large.",
+   "value": "Код раскладки слишком длинный."
+  },
+  {
+   "key": "Invalid layout code or link.",
+   "value": "Недопустимый код или ссылка на раскладку."
+  },
+  {
+   "key": "SAVE LAYOUT AS",
+   "value": "СОХРАНИТЬ РАСКЛАДКУ КАК"
+  },
+  {
+   "key": "Save a new board in My Layouts.",
+   "value": "Новая раскладка появится в разделе «Мои раскладки»."
+  },
+  {
+   "key": "Layout saved.",
+   "value": "Раскладка сохранена."
+  },
+  {
+   "key": "No saved layouts yet.",
+   "value": "У вас пока нет сохранённых раскладок."
+  },
+  {
+   "key": "(0) tiles",
+   "value": "Плиток: (0)"
+  },
+  {
+   "key": "(0) tiles. An even number is required to play.",
+   "value": "Плиток: (0). Для игры нужно чётное количество."
+  },
+  {
+   "key": "This layout has no tiles.",
+   "value": "В этой раскладке нет плиток."
+  },
+  {
+   "key": "Previous",
+   "value": "Назад"
+  },
+  {
+   "key": "Next",
+   "value": "Далее"
+  },
+  {
+   "key": "Edit",
+   "value": "Редактировать"
+  },
+  {
+   "key": "Rename",
+   "value": "Переименовать"
+  },
+  {
+   "key": "RENAME LAYOUT",
+   "value": "ПЕРЕИМЕНОВАТЬ РАСКЛАДКУ"
+  },
+  {
+   "key": "The layout was not renamed: (0)",
+   "value": "Не удалось переименовать раскладку. (0)"
+  },
+  {
+   "key": "Delete",
+   "value": "Удалить"
+  },
+  {
+   "key": "Delete \"(0)\" from My Layouts?",
+   "value": "Удалить «(0)» из раздела «Мои раскладки»?"
+  },
+  {
+   "key": "The layout was not deleted: (0)",
+   "value": "Не удалось удалить раскладку. (0)"
+  },
+  {
+   "key": "Discard",
+   "value": "Отменить изменения"
+  },
+  {
+   "key": "Discard unsaved changes to the current layout?",
+   "value": "Отменить несохранённые изменения раскладки?"
+  },
+  {
+   "key": "Export",
+   "value": "Экспортировать"
+  },
+  {
+   "key": "The layout was not exported: (0)",
+   "value": "Не удалось экспортировать раскладку. (0)"
+  },
+  {
+   "key": "Name:",
+   "value": "Название:"
+  },
+  {
+   "key": "OK",
+   "value": "ОК"
+  },
+  {
+   "key": "Exit",
+   "value": "Выйти"
+  },
+  {
+   "key": "Back to editor",
+   "value": "В редактор"
+  },
+  {
+   "key": "The layout has unsaved changes. Exit anyway?",
+   "value": "Раскладка не сохранена. Всё равно выйти?"
+  },
+  {
+   "key": "Place some tiles first.",
+   "value": "Сначала поставьте плитки."
+  },
+  {
+   "key": "The layout has (0) tiles. Tiles are removed in pairs, so add or remove one to play it.",
+   "value": "В раскладке плиток: (0). Плитки убираются парами — добавьте или уберите одну, чтобы сыграть."
+  },
+  {
+   "key": "Saving layouts needs the desktop or the web version of the game.",
+   "value": "Сохранение раскладок доступно в настольной и веб-версии игры."
+  },
+  {
+   "key": "The layout is saved to res/qenomj/layouts in the game's folder.",
+   "value": "Раскладка сохраняется в res/qenomj/layouts в папке игры."
+  },
+  {
+   "key": "The layout file is downloaded. Put it into res/qenomj/layouts to add it to the game.",
+   "value": "Файл раскладки будет скачан. Положите его в res/qenomj/layouts, чтобы добавить в игру."
+  },
+  {
+   "key": "Enter a name for the layout.",
+   "value": "Введите название раскладки."
+  },
+  {
+   "key": "A layout file \"(0)\" exists already. Press Save again to replace it.",
+   "value": "Файл раскладки \"(0)\" уже есть. Нажмите «Сохранить» ещё раз, чтобы заменить его."
+  },
+  {
+   "key": "The layout was not saved: (0)",
+   "value": "Раскладка не сохранена. (0)"
+  },
+  {
+   "key": "Saved to (0).",
+   "value": "Сохранено: (0)."
+  },
+  {
+   "key": "Downloaded (0).",
+   "value": "Скачано: (0)."
+  },
+  {
+   "key": "Tool: Camera",
+   "value": "Режим: камера"
+  },
+  {
+   "key": "Statistics",
+   "value": "Статистика"
+  },
+  {
+   "key": "MATCH STATISTICS",
+   "value": "СТАТИСТИКА ПАРТИИ"
+  },
+  {
+   "key": "STATISTICS",
+   "value": "СТАТИСТИКА"
+  },
+  {
+   "key": "Result:",
+   "value": "Результат:"
+  },
+  {
+   "key": "Tiles removed:",
+   "value": "Убрано плиток:"
+  },
+  {
+   "key": "Moves made:",
+   "value": "Сделано ходов:"
+  },
+  {
+   "key": "Hints used:",
+   "value": "Подсказок:"
+  },
+  {
+   "key": "Undos used:",
+   "value": "Отмен хода:"
+  },
+  {
+   "key": "Time:",
+   "value": "Время:"
+  },
+  {
+   "key": "Seed:",
+   "value": "Номер расклада:"
+  },
+  {
+   "key": "Victory",
+   "value": "Победа"
+  },
+  {
+   "key": "Failure",
+   "value": "Поражение"
+  },
+  {
+   "key": "Screenshot",
+   "value": "Снимок экрана"
+  },
+  {
+   "key": "About",
+   "value": "Об игре"
+  },
+  {
+   "key": "LICENSES",
+   "value": "ЛИЦЕНЗИИ"
+  },
+  {
+   "key": "Close",
+   "value": "Закрыть"
+  },
+  {
+   "key": "All layouts",
+   "value": "Все раскладки"
+  },
+  {
+   "key": "Date",
+   "value": "Дата"
+  },
+  {
+   "key": "Layout",
+   "value": "Раскладка"
+  },
+  {
+   "key": "Difficulty",
+   "value": "Сложность"
+  },
+  {
+   "key": "Result",
+   "value": "Результат"
+  },
+  {
+   "key": "Tiles removed",
+   "value": "Убрано"
+  },
+  {
+   "key": "Time",
+   "value": "Время"
+  },
+  {
+   "key": "Hints",
+   "value": "Подсказки"
+  },
+  {
+   "key": "Undos",
+   "value": "Отмены"
+  },
+  {
+   "key": "Matches:",
+   "value": "Партий:"
+  },
+  {
+   "key": "Victories:",
+   "value": "Побед:"
+  },
+  {
+   "key": "Best time:",
+   "value": "Лучшее время:"
+  },
+  {
+   "key": "No finished matches here yet.",
+   "value": "Здесь пока нет завершённых партий."
+  },
+  {
+   "key": "Screenshots need the desktop or the web version of the game.",
+   "value": "Снимки экрана доступны только в настольной и веб-версии игры."
+  },
+  {
+   "key": "Share",
+   "value": "Поделиться"
+  },
+  {
+   "key": "Choose where to share the screenshot.",
+   "value": "Выберите, куда отправить снимок экрана."
+  },
+  {
+   "key": "The screenshot was not shared: (0)",
+   "value": "Не удалось поделиться снимком экрана: (0)"
+  },
+  {
+   "key": "The screenshot was not saved: (0)",
+   "value": "Снимок экрана не сохранён: (0)"
+  },
+  {
+   "key": "Undo",
+   "value": "Ход назад"
+  },
+  {
+   "key": "Game code:",
+   "value": "Код игры:"
+  },
+  {
+   "key": "Copy code",
+   "value": "Копировать код"
+  },
+  {
+   "key": "The code (0) was copied.",
+   "value": "Код (0) скопирован."
+  },
+  {
+   "key": "The code could not be copied.",
+   "value": "Не удалось скопировать код."
+  },
+  {
+   "key": "Start from code...",
+   "value": "Начать по коду..."
+  },
+  {
+   "key": "START FROM CODE",
+   "value": "НАЧАТЬ ПО КОДУ"
+  },
+  {
+   "key": "Enter a game code or a layout code. Links also work.",
+   "value": "Введите код игры или код раскладки. Ссылки тоже подойдут."
+  },
+  {
+   "key": "Copy game code",
+   "value": "Копировать код игры"
+  },
+  {
+   "key": "Game code",
+   "value": "Код игры"
+  },
+  {
+   "key": "Layout code",
+   "value": "Код раскладки"
+  },
+  {
+   "key": "Could not open the link or code. (0)",
+   "value": "Не удалось открыть ссылку или код. (0)"
+  },
+  {
+   "key": "The link or code is too large.",
+   "value": "Ссылка или код слишком длинные."
+  },
+  {
+   "key": "The challenge code is too large.",
+   "value": "Код вызова слишком длинный."
+  },
+  {
+   "key": "Invalid challenge code or link.",
+   "value": "Недопустимый код вызова или ссылка."
+  },
+  {
+   "key": "Invalid challenge grid.",
+   "value": "Некорректная сетка в коде вызова."
+  },
+  {
+   "key": "Unsupported challenge format version.",
+   "value": "Эта версия формата вызова не поддерживается."
+  },
+  {
+   "key": "Unsupported challenge generation version.",
+   "value": "Вызов создан в неподдерживаемой версии игры."
+  },
+  {
+   "key": "There is no text to paste.",
+   "value": "Нет текста для вставки."
+  },
+  {
+   "key": "Start",
+   "value": "Начать"
+  },
+  {
+   "key": "Paste",
+   "value": "Вставить"
+  },
+  {
+   "key": "This is not a game code. Check it and try again.",
+   "value": "Это не код игры. Проверьте его и попробуйте ещё раз."
+  },
+  {
+   "key": "This layout is not on this device. Save it from its layout code first.",
+   "value": "Этой раскладки нет на устройстве. Сначала сохраните её по коду раскладки."
+  },
+  {
+   "key": "The layout is damaged or is not supported.",
+   "value": "Раскладка повреждена или не поддерживается."
+  },
+  {
+   "key": "Unknown error.",
+   "value": "Неизвестная ошибка."
+  },
+  {
+   "key": "Invalid QMJL checksum",
+   "value": "Данные раскладки повреждены или неполны."
+  },
+  {
+   "key": "Invalid QMJL payload length",
+   "value": "Данные раскладки повреждены или неполны."
+  },
+  {
+   "key": "Truncated QMJL payload",
+   "value": "Данные раскладки повреждены или неполны."
+  },
+  {
+   "key": "Unsupported QMJL version",
+   "value": "Эта версия формата раскладки не поддерживается."
+  },
+  {
+   "key": "Unknown QMJL flags",
+   "value": "Эта версия формата раскладки не поддерживается."
+  },
+  {
+   "key": "Unsupported KMahjongg map version",
+   "value": "Эта версия формата KMahjongg не поддерживается."
+  },
+  {
+   "key": "QMJL text length is outside the allowed bounds",
+   "value": "Название слишком длинное."
+  },
+  {
+   "key": "QMJL UTF-8 length is outside the allowed bounds",
+   "value": "Название слишком длинное."
+  },
+  {
+   "key": "Invalid layout name",
+   "value": "Такое название использовать нельзя."
+  },
+  {
+   "key": "Invalid QMJL Unicode text",
+   "value": "Такое название использовать нельзя."
+  },
+  {
+   "key": "Layout has no tiles",
+   "value": "В этой раскладке нет плиток."
+  },
+  {
+   "key": "Layout has too many tiles",
+   "value": "В этой раскладке слишком много плиток."
+  },
+  {
+   "key": "Invalid QMJL dimensions or tile count",
+   "value": "Эта раскладка слишком большая."
+  },
+  {
+   "key": "QMJL payload exceeds the size limit",
+   "value": "Эта раскладка слишком большая."
+  },
+  {
+   "key": "Unsupported layout rule set",
+   "value": "Для этой раскладки нужны правила, которых нет в игре."
+  },
+  {
+   "key": "Unsupported layout tile face",
+   "value": "В этой раскладке есть плитки, которых нет в игре."
+  },
+  {
+   "key": "Layout file is too large",
+   "value": "Файл слишком большой."
+  },
+  {
+   "key": "The layout file could not be opened",
+   "value": "Не удалось открыть файл."
+  },
+  {
+   "key": "The layout file could not be read",
+   "value": "Не удалось прочитать файл."
+  },
+  {
+   "key": "The layout file could not be written",
+   "value": "Не удалось записать файл."
+  },
+  {
+   "key": "A file with that name already exists",
+   "value": "Файл с таким именем уже есть."
+  },
+  {
+   "key": "A layout file picker is already open",
+   "value": "Другое окно выбора файла ещё открыто."
+  },
+  {
+   "key": "Another file choice is still open.",
+   "value": "Другое окно выбора файла ещё открыто."
+  },
+  {
+   "key": "The layout file picker could not be opened",
+   "value": "Сейчас нельзя выбрать файл. Попробуйте ещё раз."
+  },
+  {
+   "key": "The file picker cannot be shown now.",
+   "value": "Сейчас нельзя выбрать файл. Попробуйте ещё раз."
+  },
+  {
+   "key": "The share sheet cannot be shown.",
+   "value": "Сейчас нельзя открыть окно отправки. Попробуйте ещё раз."
+  },
+  {
+   "key": "The local layout could not be found.",
+   "value": "Этой раскладки больше нет в разделе «Мои раскладки»."
+  },
+  {
+   "key": "The local layout library could not be read.",
+   "value": "Не удалось прочитать раздел «Мои раскладки»."
+  },
+  {
+   "key": "The local layout library could not be written.",
+   "value": "Не удалось записать раздел «Мои раскладки» на это устройство."
+  },
+  {
+   "key": "The local layout library uses an unsupported version.",
+   "value": "Раздел «Мои раскладки» сохранён другой версией игры."
+  },
+  {
+   "key": "X-shaped",
+   "value": "Х-образный"
+  },
+  {
+   "key": "Alien",
+   "value": "Чужой"
+  },
+  {
+   "key": "Arena",
+   "value": "Арена"
+  },
+  {
+   "key": "Arrow",
+   "value": "Стрела"
+  },
+  {
+   "key": "Atlantis",
+   "value": "Атлантида"
+  },
+  {
+   "key": "Balance",
+   "value": "Баланс"
+  },
+  {
+   "key": "Bicycle",
+   "value": "Велосипед"
+  },
+  {
+   "key": "Butterfly",
+   "value": "Бабочка"
+  },
+  {
+   "key": "Castle",
+   "value": "Замок"
+  },
+  {
+   "key": "Cat",
+   "value": "Кот"
+  },
+  {
+   "key": "Chains",
+   "value": "Цепи"
+  },
+  {
+   "key": "Checkered",
+   "value": "В клеточку"
+  },
+  {
+   "key": "Chip",
+   "value": "Матрица"
+  },
+  {
+   "key": "Crab",
+   "value": "Краб"
+  },
+  {
+   "key": "Dog",
+   "value": "Собака"
+  },
+  {
+   "key": "Dragon",
+   "value": "Дракон"
+  },
+  {
+   "key": "Eagle",
+   "value": "Орёл"
+  },
+  {
+   "key": "Eye",
+   "value": "Глаз"
+  },
+  {
+   "key": "Girl",
+   "value": "Девушка"
+  },
+  {
+   "key": "Grail",
+   "value": "Грааль"
+  },
+  {
+   "key": "Grid",
+   "value": "Сетка"
+  },
+  {
+   "key": "Key",
+   "value": "Ключ"
+  },
+  {
+   "key": "Mask",
+   "value": "Маска"
+  },
+  {
+   "key": "Maze",
+   "value": "Лабиринт Минотавра"
+  },
+  {
+   "key": "Penta",
+   "value": "Пента"
+  },
+  {
+   "key": "Pyramid",
+   "value": "Пирамида"
+  },
+  {
+   "key": "Rocket",
+   "value": "Ракета"
+  },
+  {
+   "key": "Star",
+   "value": "Звезда"
+  },
+  {
+   "key": "Star Ship",
+   "value": "Звёздный корабль"
+  },
+  {
+   "key": "Swirl",
+   "value": "Вихрь"
+  },
+  {
+   "key": "Temple",
+   "value": "Храм"
+  },
+  {
+   "key": "The Door",
+   "value": "Дверь"
+  },
+  {
+   "key": "Theatre",
+   "value": "Театр"
+  },
+  {
+   "key": "The bug",
+   "value": "Жук"
+  },
+  {
+   "key": "Tomb",
+   "value": "Гробница"
+  },
+  {
+   "key": "Tower",
+   "value": "Башня"
+  },
+  {
+   "key": "Volcano",
+   "value": "Вулкан"
+  },
+  {
+   "key": "Well",
+   "value": "Колодец"
+  }
+ ]
+}

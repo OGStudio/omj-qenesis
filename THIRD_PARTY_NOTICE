@@ -1,0 +1,23 @@
+# Third-party notices for Oh Mah Jong
+
+Third-party code and assets keep their own licenses. See
+res/qenomj/licenses.txt for credits, copyright notices and license texts.
+The game also displays them in Settings > About.
+
+## Code
+
+The QR code encoder in src/qenomj/editor/LayoutQr.hx adapts Project
+Nayuki's QR Code generator. See LICENSE for its MIT license.
+The libraries bundled with the game vary by platform.
+
+## Fonts and audio
+
+Acme and Cuprum use the SIL Open Font License 1.1. Kevin MacLeod's music
+and the sound effects from Freesound have individual Creative Commons
+terms listed in res/qenomj/licenses.txt.
+
+## Reuse
+
+See LICENSE-CONTENT.md before reusing artwork or audio. In particular,
+the game's license does not grant permission to reuse the Neo tile art
+by Sahua D or the track "East River" by JewelBeat.

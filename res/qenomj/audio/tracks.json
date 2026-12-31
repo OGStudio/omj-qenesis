@@ -1,0 +1,22 @@
+{
+  "tracks": [
+    { "name": "Eastern Thought", "file": "eastern_thought.ogg", "web": true },
+    { "name": "Floating Cities", "file": "floating_cities.ogg", "web": true },
+    { "name": "Memory Lane", "file": "memory_lane.ogg", "web": true },
+    { "name": "Ether Vox", "file": "ether_vox.ogg", "web": false },
+    { "name": "Cherry Blossom", "file": "cherry_blossom.ogg", "web": false },
+    { "name": "Ishikari Lore", "file": "ishikari_lore.ogg", "web": false },
+    { "name": "Lasting Hope", "file": "lasting_hope.ogg", "web": false },
+    { "name": "Opium", "file": "opium.ogg", "web": false },
+    { "name": "Ripples", "file": "ripples.ogg", "web": false },
+    { "name": "Ritual", "file": "ritual.ogg", "web": false },
+    { "name": "Senbazuru", "file": "senbazuru.ogg", "web": false },
+    { "name": "Skye Cuillin", "file": "skye_cuillin.ogg", "web": false },
+    { "name": "Temple of the Manes", "file": "temple_of_the_manes.ogg", "web": false },
+    { "name": "Blue Feather", "file": "blue_feather.ogg", "web": false },
+    { "name": "Clear Waters", "file": "clear_waters.ogg", "web": false },
+    { "name": "Eternal Hope", "file": "eternal_hope.ogg", "web": false },
+    { "name": "Prelude in C BWV 846", "file": "prelude_in_c_bwv_846.ogg", "web": false },
+    { "name": "Snowdrop", "file": "snowdrop.ogg", "web": false }
+  ]
+}

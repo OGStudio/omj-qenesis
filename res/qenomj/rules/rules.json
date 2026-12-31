@@ -1,0 +1,48 @@
+{
+ "easy": {
+  "kinds": [
+   "bamboo:9:4",
+   "dots:9:4",
+   "symbols:9:4",
+   "dragons:3:4",
+   "winds:4:4"
+  ],
+  "aliases": {}
+ },
+ "normal": {
+  "kinds": [
+   "bamboo:9:4",
+   "dots:9:4",
+   "symbols:9:4",
+   "dragons:3:4",
+   "winds:4:4",
+   "seasons:4:1",
+   "flowers:4:1"
+  ],
+  "aliases": {
+   "flowers1": "flowers",
+   "flowers2": "flowers",
+   "flowers3": "flowers",
+   "flowers4": "flowers",
+   "seasons1": "seasons",
+   "seasons2": "seasons",
+   "seasons3": "seasons",
+   "seasons4": "seasons"
+  }
+ },
+ "relaxing": {
+  "kinds": [
+   "bamboo:9:4",
+   "dots:9:4",
+   "symbols:9:2",
+   "dragons:3:2"
+  ],
+  "aliases": {}
+ },
+ "test_rule": {
+  "kinds": [
+   "bamboo:9:2"
+  ],
+  "aliases": {}
+ }
+}

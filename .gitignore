@@ -1,0 +1,28 @@
+# Build output, toolchain and libraries
+/build/
+/bin/
+/.haxelib/
+/qbt
+/qbt.cmd
+/haxe-*.tar.gz
+/haxe-*.zip
+
+# HashLink, which compiles inside its source directory
+/vendor/hashlink/**/*.o
+/vendor/hashlink/**/*.d
+/vendor/hashlink/*.hdll
+/vendor/hashlink/libhl.dylib
+/vendor/hashlink/libhl.so
+/vendor/hashlink/hl
+/vendor/hashlink/hlc
+/vendor/hashlink/include/openal/
+/vendor/hashlink/include/sdl/
+
+# Files written by running programs
+/logs/
+/tmp-build/
+/res/.tmp/
+
+# Operating system files
+.DS_Store
+Thumbs.db

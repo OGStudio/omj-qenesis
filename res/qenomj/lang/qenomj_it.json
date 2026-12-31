@@ -1,0 +1,1125 @@
+{
+ "lang": "it",
+ "translations": [
+  {
+   "key": "Graphics:",
+   "value": "Grafica:"
+  },
+  {
+   "key": "Low",
+   "value": "Bassa"
+  },
+  {
+   "key": "High",
+   "value": "Alta"
+  },
+  {
+   "key": "Windowed",
+   "value": "In finestra"
+  },
+  {
+   "key": "Fullscreen",
+   "value": "Schermo intero"
+  },
+  {
+   "key": "Sounds:",
+   "value": "Suoni:"
+  },
+  {
+   "key": "(graphics changes after restart)",
+   "value": "(le modifiche alla grafica si applicano al riavvio)"
+  },
+  {
+   "key": "(difficulty for a new game)",
+   "value": "(difficoltà per una nuova partita)"
+  },
+  {
+   "key": "32 Columns",
+   "value": "32 colonne"
+  },
+  {
+   "key": "4 Winds",
+   "value": "4 venti"
+  },
+  {
+   "key": "ABOUT OH MAH JONG",
+   "value": "INFO SU OH MAH JONG"
+  },
+  {
+   "key": "Altar",
+   "value": "Altare"
+  },
+  {
+   "key": "Apply settings",
+   "value": "Applica"
+  },
+  {
+   "key": "Auto",
+   "value": "Automatica"
+  },
+  {
+   "key": "Auto camera:",
+   "value": "Telecamera automatica:"
+  },
+  {
+   "key": "Bat",
+   "value": "Pipistrello"
+  },
+  {
+   "key": "Camera:",
+   "value": "Telecamera:"
+  },
+  {
+   "key": "Classic",
+   "value": "Classico"
+  },
+  {
+   "key": "Default",
+   "value": "Predefinito"
+  },
+  {
+   "key": "Difficulty:",
+   "value": "Difficoltà:"
+  },
+  {
+   "key": "Easy",
+   "value": "Facile"
+  },
+  {
+   "key": "FAILURE",
+   "value": "SCONFITTA"
+  },
+  {
+   "key": "Flowers",
+   "value": "Fiori"
+  },
+  {
+   "key": "Galaxy",
+   "value": "Galassia"
+  },
+  {
+   "key": "Hard",
+   "value": "Difficile"
+  },
+  {
+   "key": "Helios",
+   "value": "Elio"
+  },
+  {
+   "key": "It can be solved. We checked.",
+   "value": "Non arrenderti. Una soluzione c’è. Abbiamo verificato."
+  },
+  {
+   "key": "Language:",
+   "value": "Lingua:"
+  },
+  {
+   "key": "Large",
+   "value": "Grande"
+  },
+  {
+   "key": "Large x2",
+   "value": "Grande x2"
+  },
+  {
+   "key": "Large x3",
+   "value": "Grande x3"
+  },
+  {
+   "key": "Layout:",
+   "value": "Schema:"
+  },
+  {
+   "key": "Loading",
+   "value": "Caricamento"
+  },
+  {
+   "key": "Mahjong",
+   "value": "Mahjong"
+  },
+  {
+   "key": "Manual",
+   "value": "Manuale"
+  },
+  {
+   "key": "Maya",
+   "value": "Maya"
+  },
+  {
+   "key": "Medium",
+   "value": "Medio"
+  },
+  {
+   "key": "Medium x2",
+   "value": "Medio x2"
+  },
+  {
+   "key": "Medium x3",
+   "value": "Medio x3"
+  },
+  {
+   "key": "Mode:",
+   "value": "Modalità:"
+  },
+  {
+   "key": "Music:",
+   "value": "Musica:"
+  },
+  {
+   "key": "Neo",
+   "value": "Neo"
+  },
+  {
+   "key": "New Year",
+   "value": "Capodanno"
+  },
+  {
+   "key": "No Music",
+   "value": "Senza musica"
+  },
+  {
+   "key": "Off",
+   "value": "No"
+  },
+  {
+   "key": "Pirates",
+   "value": "Pirati"
+  },
+  {
+   "key": "Play again",
+   "value": "Gioca ancora"
+  },
+  {
+   "key": "Possible moves:",
+   "value": "Mosse possibili:"
+  },
+  {
+   "key": "Relaxing",
+   "value": "Relax"
+  },
+  {
+   "key": "Retry",
+   "value": "Riprova"
+  },
+  {
+   "key": "Robot",
+   "value": "Robot"
+  },
+  {
+   "key": "Room",
+   "value": "Stanza"
+  },
+  {
+   "key": "New Year's Eve",
+   "value": "San Silvestro"
+  },
+  {
+   "key": "Room Cubemap",
+   "value": "Panorama della stanza"
+  },
+  {
+   "key": "Scene:",
+   "value": "Scena:"
+  },
+  {
+   "key": "SETTINGS",
+   "value": "IMPOSTAZIONI"
+  },
+  {
+   "key": "Shield",
+   "value": "Scudo"
+  },
+  {
+   "key": "Shisen-Sho",
+   "value": "Shisen-Sho"
+  },
+  {
+   "key": "Shisen-Sho with gravity",
+   "value": "Shisen-Sho con gravità"
+  },
+  {
+   "key": "Slight",
+   "value": "Moderata"
+  },
+  {
+   "key": "Small",
+   "value": "Piccolo"
+  },
+  {
+   "key": "Small x2",
+   "value": "Piccolo x2"
+  },
+  {
+   "key": "Small x3",
+   "value": "Piccolo x3"
+  },
+  {
+   "key": "Strong",
+   "value": "Forte"
+  },
+  {
+   "key": "The Turtle",
+   "value": "Tartaruga"
+  },
+  {
+   "key": "Tile theme:",
+   "value": "Stile tessere:"
+  },
+  {
+   "key": "Tiles to remove:",
+   "value": "Tessere rimosse:"
+  },
+  {
+   "key": "Try another seed",
+   "value": "Cambia seme"
+  },
+  {
+   "key": "VICTORY",
+   "value": "VITTORIA"
+  },
+  {
+   "key": "Weak",
+   "value": "Debole"
+  },
+  {
+   "key": "about_text",
+   "value": "Versione {version}\\nUn rifacimento di OGS Mahjong 1.0 del team OpenGameStudio.\\n\\nSviluppo:\\nIvan \"KaiSD\" Korystin, Michael \"kornerr\" Kapelko\\n\\nTeam originale di OGS Mahjong:\\nGrazie ad Anton Chernov e Timur Malikin per i modelli 3D.\\n\\nMusica: Kevin MacLeod (CC BY 4.0)\\nSuoni: junggle, Wolfsinger, FreqMan (CC BY 4.0), KorgMS2000B\\nRealizzato con Qenesis 0.5, Haxe e Heaps.\\n\\nCodice: MIT. Contenuti originali: CC BY 4.0.\\nI contenuti di terzi mantengono le proprie licenze.\\n\\nPrivacy: il gioco non raccoglie dati personali. Impostazioni, statistiche e schemi restano sul dispositivo."
+  },
+  {
+   "key": "NEW VERSION AVAILABLE",
+   "value": "NUOVA VERSIONE DISPONIBILE"
+  },
+  {
+   "key": "Version (0) is available. You have version (1).",
+   "value": "È disponibile la versione (0). Hai la versione (1)."
+  },
+  {
+   "key": "Download",
+   "value": "Scarica"
+  },
+  {
+   "key": "Later",
+   "value": "Più tardi"
+  },
+  {
+   "key": "Layout creator",
+   "value": "Editor di schemi"
+  },
+  {
+   "key": "New layout",
+   "value": "Nuovo schema"
+  },
+  {
+   "key": "Untitled layout",
+   "value": "Schema senza titolo"
+  },
+  {
+   "key": "Tool: Place",
+   "value": "Posiziona"
+  },
+  {
+   "key": "Tool: Remove",
+   "value": "Rimuovi"
+  },
+  {
+   "key": "Clear",
+   "value": "Svuota"
+  },
+  {
+   "key": "Tiles:",
+   "value": "Tessere:"
+  },
+  {
+   "key": "Play",
+   "value": "Gioca"
+  },
+  {
+   "key": "Save",
+   "value": "Salva"
+  },
+  {
+   "key": "SAVE LAYOUT",
+   "value": "SALVA SCHEMA"
+  },
+  {
+   "key": "My Layouts",
+   "value": "I miei schemi"
+  },
+  {
+   "key": "Import layout",
+   "value": "Importa schema"
+  },
+  {
+   "key": "Layout preview",
+   "value": "Anteprima"
+  },
+  {
+   "key": "Save a copy",
+   "value": "Salva una copia"
+  },
+  {
+   "key": "Edit geometry",
+   "value": "Modifica forma"
+  },
+  {
+   "key": "This opens a new draft with the same tile positions. The game will deal tiles using the current difficulty rules.",
+   "value": "Si apre una bozza con le stesse posizioni. Il gioco distribuisce le tessere in base alla difficoltà attuale."
+  },
+  {
+   "key": "Could not open the layout. (0)",
+   "value": "Impossibile aprire lo schema. (0)"
+  },
+  {
+   "key": "Save As...",
+   "value": "Salva con nome..."
+  },
+  {
+   "key": "Export layout...",
+   "value": "Esporta schema..."
+  },
+  {
+   "key": "Share layout...",
+   "value": "Condividi schema..."
+  },
+  {
+   "key": "Share layout",
+   "value": "Condividi schema"
+  },
+  {
+   "key": "Share",
+   "value": "Condividi"
+  },
+  {
+   "key": "Paste code...",
+   "value": "Incolla codice..."
+  },
+  {
+   "key": "Layout code copied.",
+   "value": "Codice dello schema copiato."
+  },
+  {
+   "key": "Share link",
+   "value": "Condividi link"
+  },
+  {
+   "key": "Share code",
+   "value": "Condividi codice"
+  },
+  {
+   "key": "Copy link",
+   "value": "Copia link"
+  },
+  {
+   "key": "Scan with another device.",
+   "value": "Scansiona con un altro dispositivo."
+  },
+  {
+   "key": "This layout link is too long for a QR code.",
+   "value": "Link troppo lungo per un codice QR."
+  },
+  {
+   "key": "Layout link copied.",
+   "value": "Link dello schema copiato."
+  },
+  {
+   "key": "The text could not be copied.",
+   "value": "Impossibile copiare il testo."
+  },
+  {
+   "key": "The layout could not be shared. (0)",
+   "value": "Impossibile condividere lo schema. (0)"
+  },
+  {
+   "key": "The layout code is too large.",
+   "value": "Codice dello schema troppo grande."
+  },
+  {
+   "key": "Invalid layout code or link.",
+   "value": "Codice o link dello schema non valido."
+  },
+  {
+   "key": "SAVE LAYOUT AS",
+   "value": "SALVA SCHEMA CON NOME"
+  },
+  {
+   "key": "Save a new board in My Layouts.",
+   "value": "Salva un nuovo schema in \"I miei schemi\"."
+  },
+  {
+   "key": "Layout saved.",
+   "value": "Schema salvato."
+  },
+  {
+   "key": "No saved layouts yet.",
+   "value": "Nessuno schema salvato."
+  },
+  {
+   "key": "(0) tiles",
+   "value": "(0) [0:tessera|tessere]"
+  },
+  {
+   "key": "(0) tiles. An even number is required to play.",
+   "value": "Tessere: (0). Per giocare serve un numero pari."
+  },
+  {
+   "key": "This layout has no tiles.",
+   "value": "Lo schema non contiene tessere."
+  },
+  {
+   "key": "Previous",
+   "value": "Precedente"
+  },
+  {
+   "key": "Next",
+   "value": "Avanti"
+  },
+  {
+   "key": "Edit",
+   "value": "Modifica"
+  },
+  {
+   "key": "Rename",
+   "value": "Rinomina"
+  },
+  {
+   "key": "RENAME LAYOUT",
+   "value": "RINOMINA SCHEMA"
+  },
+  {
+   "key": "The layout was not renamed: (0)",
+   "value": "Impossibile rinominare lo schema. (0)"
+  },
+  {
+   "key": "Delete",
+   "value": "Elimina"
+  },
+  {
+   "key": "Delete \"(0)\" from My Layouts?",
+   "value": "Eliminare \"(0)\" da \"I miei schemi\"?"
+  },
+  {
+   "key": "The layout was not deleted: (0)",
+   "value": "Impossibile eliminare lo schema. (0)"
+  },
+  {
+   "key": "Discard",
+   "value": "Scarta"
+  },
+  {
+   "key": "Discard unsaved changes to the current layout?",
+   "value": "Scartare le modifiche non salvate allo schema attuale?"
+  },
+  {
+   "key": "Export",
+   "value": "Esporta"
+  },
+  {
+   "key": "The layout was not exported: (0)",
+   "value": "Esportazione non riuscita. (0)"
+  },
+  {
+   "key": "Name:",
+   "value": "Nome:"
+  },
+  {
+   "key": "OK",
+   "value": "OK"
+  },
+  {
+   "key": "Exit",
+   "value": "Esci"
+  },
+  {
+   "key": "Back to editor",
+   "value": "Torna all’editor"
+  },
+  {
+   "key": "The layout has unsaved changes. Exit anyway?",
+   "value": "Modifiche non salvate. Uscire comunque?"
+  },
+  {
+   "key": "Place some tiles first.",
+   "value": "Posiziona prima delle tessere."
+  },
+  {
+   "key": "The layout has (0) tiles. Tiles are removed in pairs, so add or remove one to play it.",
+   "value": "Tessere: (0). Si rimuovono a coppie.\nAggiungine o rimuovine una per giocare."
+  },
+  {
+   "key": "Saving layouts needs the desktop or the web version of the game.",
+   "value": "Per salvare gli schemi serve la versione desktop o web."
+  },
+  {
+   "key": "The layout is saved to res/qenomj/layouts in the game's folder.",
+   "value": "Lo schema viene salvato in res/qenomj/layouts nella cartella del gioco."
+  },
+  {
+   "key": "The layout file is downloaded. Put it into res/qenomj/layouts to add it to the game.",
+   "value": "Sposta il file scaricato in res/qenomj/layouts per aggiungere lo schema al gioco."
+  },
+  {
+   "key": "Enter a name for the layout.",
+   "value": "Dai un nome allo schema."
+  },
+  {
+   "key": "A layout file \"(0)\" exists already. Press Save again to replace it.",
+   "value": "Il file \"(0)\" esiste già. Premi di nuovo Salva per sostituirlo."
+  },
+  {
+   "key": "The layout was not saved: (0)",
+   "value": "Salvataggio non riuscito. (0)"
+  },
+  {
+   "key": "Saved to (0).",
+   "value": "Salvato in (0)."
+  },
+  {
+   "key": "Downloaded (0).",
+   "value": "Scaricato (0)."
+  },
+  {
+   "key": "Tool: Camera",
+   "value": "Telecamera"
+  },
+  {
+   "key": "Statistics",
+   "value": "Statistiche"
+  },
+  {
+   "key": "MATCH STATISTICS",
+   "value": "STATISTICHE PARTITA"
+  },
+  {
+   "key": "STATISTICS",
+   "value": "STATISTICHE"
+  },
+  {
+   "key": "Result:",
+   "value": "Esito:"
+  },
+  {
+   "key": "Tiles removed:",
+   "value": "Tessere rimosse:"
+  },
+  {
+   "key": "Moves made:",
+   "value": "Mosse fatte:"
+  },
+  {
+   "key": "Hints used:",
+   "value": "Aiuti usati:"
+  },
+  {
+   "key": "Undos used:",
+   "value": "Mosse annullate:"
+  },
+  {
+   "key": "Time:",
+   "value": "Tempo:"
+  },
+  {
+   "key": "Seed:",
+   "value": "Seme:"
+  },
+  {
+   "key": "Victory",
+   "value": "Vittoria"
+  },
+  {
+   "key": "Failure",
+   "value": "Sconfitta"
+  },
+  {
+   "key": "Screenshot",
+   "value": "Schermata"
+  },
+  {
+   "key": "About",
+   "value": "Informazioni"
+  },
+  {
+   "key": "LICENSES",
+   "value": "LICENZE"
+  },
+  {
+   "key": "Close",
+   "value": "Chiudi"
+  },
+  {
+   "key": "All layouts",
+   "value": "Tutti gli schemi"
+  },
+  {
+   "key": "Date",
+   "value": "Data"
+  },
+  {
+   "key": "Layout",
+   "value": "Schema"
+  },
+  {
+   "key": "Difficulty",
+   "value": "Difficoltà"
+  },
+  {
+   "key": "Result",
+   "value": "Esito"
+  },
+  {
+   "key": "Tiles removed",
+   "value": "Rimosse"
+  },
+  {
+   "key": "Time",
+   "value": "Tempo"
+  },
+  {
+   "key": "Hints",
+   "value": "Aiuti"
+  },
+  {
+   "key": "Undos",
+   "value": "Annullate"
+  },
+  {
+   "key": "Matches:",
+   "value": "Partite:"
+  },
+  {
+   "key": "Victories:",
+   "value": "Vittorie:"
+  },
+  {
+   "key": "Best time:",
+   "value": "Tempo migliore:"
+  },
+  {
+   "key": "No finished matches here yet.",
+   "value": "Nessuna partita conclusa qui."
+  },
+  {
+   "key": "Screenshots need the desktop or the web version of the game.",
+   "value": "Per le schermate serve la versione desktop o web."
+  },
+  {
+   "key": "Choose where to share the screenshot.",
+   "value": "Scegli dove condividere la schermata."
+  },
+  {
+   "key": "The screenshot was not shared: (0)",
+   "value": "Impossibile condividere la schermata. (0)"
+  },
+  {
+   "key": "The screenshot was not saved: (0)",
+   "value": "Impossibile salvare la schermata. (0)"
+  },
+  {
+   "key": "Undo",
+   "value": "Annulla mossa"
+  },
+  {
+   "key": "Game code:",
+   "value": "Codice partita:"
+  },
+  {
+   "key": "Copy code",
+   "value": "Copia codice"
+  },
+  {
+   "key": "The code (0) was copied.",
+   "value": "Codice (0) copiato."
+  },
+  {
+   "key": "The code could not be copied.",
+   "value": "Impossibile copiare il codice."
+  },
+  {
+   "key": "Start from code...",
+   "value": "Avvia con codice..."
+  },
+  {
+   "key": "START FROM CODE",
+   "value": "AVVIA CON CODICE"
+  },
+  {
+   "key": "Enter a game code or a layout code. Links also work.",
+   "value": "Inserisci un codice partita, un codice schema o un link."
+  },
+  {
+   "key": "Copy game code",
+   "value": "Copia codice partita"
+  },
+  {
+   "key": "Game code",
+   "value": "Codice partita"
+  },
+  {
+   "key": "Layout code",
+   "value": "Codice schema"
+  },
+  {
+   "key": "Could not open the link or code. (0)",
+   "value": "Impossibile aprire il link o il codice. (0)"
+  },
+  {
+   "key": "The link or code is too large.",
+   "value": "Link o codice troppo grande."
+  },
+  {
+   "key": "The challenge code is too large.",
+   "value": "Codice sfida troppo grande."
+  },
+  {
+   "key": "Invalid challenge code or link.",
+   "value": "Codice o link della sfida non valido."
+  },
+  {
+   "key": "Invalid challenge grid.",
+   "value": "Griglia della sfida non valida."
+  },
+  {
+   "key": "Unsupported challenge format version.",
+   "value": "Versione del formato sfida non supportata."
+  },
+  {
+   "key": "Unsupported challenge generation version.",
+   "value": "Versione del generatore di sfide non supportata."
+  },
+  {
+   "key": "There is no text to paste.",
+   "value": "Nessun testo da incollare."
+  },
+  {
+   "key": "Start",
+   "value": "Avvia"
+  },
+  {
+   "key": "Paste",
+   "value": "Incolla"
+  },
+  {
+   "key": "This is not a game code. Check it and try again.",
+   "value": "Codice partita non valido. Controlla e riprova."
+  },
+  {
+   "key": "This layout is not on this device. Save it from its layout code first.",
+   "value": "Schema assente sul dispositivo. Salvalo prima con il suo codice."
+  },
+  {
+   "key": "The layout is damaged or is not supported.",
+   "value": "Schema danneggiato o non supportato."
+  },
+  {
+   "key": "Unknown error.",
+   "value": "Errore sconosciuto."
+  },
+  {
+   "key": "Invalid QMJL checksum",
+   "value": "Dati dello schema danneggiati o incompleti."
+  },
+  {
+   "key": "Invalid QMJL payload length",
+   "value": "Dati dello schema danneggiati o incompleti."
+  },
+  {
+   "key": "Truncated QMJL payload",
+   "value": "Dati dello schema danneggiati o incompleti."
+  },
+  {
+   "key": "Unsupported QMJL version",
+   "value": "Versione del formato dello schema non supportata."
+  },
+  {
+   "key": "Unknown QMJL flags",
+   "value": "Versione del formato dello schema non supportata."
+  },
+  {
+   "key": "Unsupported KMahjongg map version",
+   "value": "Versione del formato KMahjongg non supportata."
+  },
+  {
+   "key": "QMJL text length is outside the allowed bounds",
+   "value": "Il nome è troppo lungo."
+  },
+  {
+   "key": "QMJL UTF-8 length is outside the allowed bounds",
+   "value": "Il nome è troppo lungo."
+  },
+  {
+   "key": "Invalid layout name",
+   "value": "Nome non consentito."
+  },
+  {
+   "key": "Invalid QMJL Unicode text",
+   "value": "Nome non consentito."
+  },
+  {
+   "key": "Layout has no tiles",
+   "value": "Lo schema non contiene tessere."
+  },
+  {
+   "key": "Layout has too many tiles",
+   "value": "Lo schema ha troppe tessere."
+  },
+  {
+   "key": "Invalid QMJL dimensions or tile count",
+   "value": "Schema troppo grande."
+  },
+  {
+   "key": "QMJL payload exceeds the size limit",
+   "value": "Schema troppo grande."
+  },
+  {
+   "key": "Unsupported layout rule set",
+   "value": "Lo schema richiede regole non disponibili."
+  },
+  {
+   "key": "Unsupported layout tile face",
+   "value": "Lo schema usa tessere non disponibili."
+  },
+  {
+   "key": "Layout file is too large",
+   "value": "File troppo grande."
+  },
+  {
+   "key": "The layout file could not be opened",
+   "value": "Impossibile aprire il file."
+  },
+  {
+   "key": "The layout file could not be read",
+   "value": "Impossibile leggere il file."
+  },
+  {
+   "key": "The layout file could not be written",
+   "value": "Impossibile scrivere il file."
+  },
+  {
+   "key": "A file with that name already exists",
+   "value": "Esiste già un file con questo nome."
+  },
+  {
+   "key": "A layout file picker is already open",
+   "value": "È già aperta una finestra di selezione file."
+  },
+  {
+   "key": "Another file choice is still open.",
+   "value": "È già aperta una finestra di selezione file."
+  },
+  {
+   "key": "The layout file picker could not be opened",
+   "value": "Impossibile scegliere un file. Riprova."
+  },
+  {
+   "key": "The file picker cannot be shown now.",
+   "value": "Impossibile scegliere un file. Riprova."
+  },
+  {
+   "key": "The share sheet cannot be shown.",
+   "value": "Impossibile aprire la finestra di condivisione. Riprova."
+  },
+  {
+   "key": "The local layout could not be found.",
+   "value": "Lo schema non è più in \"I miei schemi\"."
+  },
+  {
+   "key": "The local layout library could not be read.",
+   "value": "Impossibile leggere \"I miei schemi\"."
+  },
+  {
+   "key": "The local layout library could not be written.",
+   "value": "Impossibile salvare \"I miei schemi\" sul dispositivo."
+  },
+  {
+   "key": "The local layout library uses an unsupported version.",
+   "value": "La raccolta \"I miei schemi\" è stata salvata con un’altra versione del gioco."
+  },
+  {
+   "key": "Save your progress before exiting?",
+   "value": "Salvare i progressi prima di uscire?"
+  },
+  {
+   "key": "Save and exit",
+   "value": "Salva ed esci"
+  },
+  {
+   "key": "Exit without saving",
+   "value": "Esci senza salvare"
+  },
+  {
+   "key": "Cancel",
+   "value": "Annulla"
+  },
+  {
+   "key": "Could not save your progress.",
+   "value": "Impossibile salvare i progressi."
+  },
+  {
+   "key": "Previous track",
+   "value": "Brano precedente"
+  },
+  {
+   "key": "Play music",
+   "value": "Riproduci musica"
+  },
+  {
+   "key": "Stop music",
+   "value": "Ferma musica"
+  },
+  {
+   "key": "Next track",
+   "value": "Brano successivo"
+  },
+  {
+   "key": "X-shaped",
+   "value": "A forma di X"
+  },
+  {
+   "key": "Alien",
+   "value": "Alieno"
+  },
+  {
+   "key": "Arena",
+   "value": "Arena"
+  },
+  {
+   "key": "Arrow",
+   "value": "Freccia"
+  },
+  {
+   "key": "Atlantis",
+   "value": "Atlantide"
+  },
+  {
+   "key": "Balance",
+   "value": "Equilibrio"
+  },
+  {
+   "key": "Bicycle",
+   "value": "Bicicletta"
+  },
+  {
+   "key": "Butterfly",
+   "value": "Farfalla"
+  },
+  {
+   "key": "Castle",
+   "value": "Castello"
+  },
+  {
+   "key": "Cat",
+   "value": "Gatto"
+  },
+  {
+   "key": "Chains",
+   "value": "Catene"
+  },
+  {
+   "key": "Checkered",
+   "value": "Scacchiera"
+  },
+  {
+   "key": "Chip",
+   "value": "Chip"
+  },
+  {
+   "key": "Crab",
+   "value": "Granchio"
+  },
+  {
+   "key": "Dog",
+   "value": "Cane"
+  },
+  {
+   "key": "Dragon",
+   "value": "Drago"
+  },
+  {
+   "key": "Eagle",
+   "value": "Aquila"
+  },
+  {
+   "key": "Eye",
+   "value": "Occhio"
+  },
+  {
+   "key": "Girl",
+   "value": "Ragazza"
+  },
+  {
+   "key": "Grail",
+   "value": "Graal"
+  },
+  {
+   "key": "Grid",
+   "value": "Griglia"
+  },
+  {
+   "key": "Key",
+   "value": "Chiave"
+  },
+  {
+   "key": "Mask",
+   "value": "Maschera"
+  },
+  {
+   "key": "Maze",
+   "value": "Labirinto"
+  },
+  {
+   "key": "Penta",
+   "value": "Penta"
+  },
+  {
+   "key": "Pyramid",
+   "value": "Piramide"
+  },
+  {
+   "key": "Rocket",
+   "value": "Razzo"
+  },
+  {
+   "key": "Star",
+   "value": "Stella"
+  },
+  {
+   "key": "Star Ship",
+   "value": "Astronave"
+  },
+  {
+   "key": "Swirl",
+   "value": "Vortice"
+  },
+  {
+   "key": "Temple",
+   "value": "Tempio"
+  },
+  {
+   "key": "The Door",
+   "value": "Porta"
+  },
+  {
+   "key": "Theatre",
+   "value": "Teatro"
+  },
+  {
+   "key": "The bug",
+   "value": "Scarabeo"
+  },
+  {
+   "key": "Tomb",
+   "value": "Tomba"
+  },
+  {
+   "key": "Tower",
+   "value": "Torre"
+  },
+  {
+   "key": "Volcano",
+   "value": "Vulcano"
+  },
+  {
+   "key": "Well",
+   "value": "Pozzo"
+  }
+ ]
+}

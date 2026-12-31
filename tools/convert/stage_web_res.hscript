@@ -1,0 +1,42 @@
+// Stage the merged resources without SVG sources or non-web music.
+var source = fs.exists("build/res") ? "build/res" : "res";
+var manifest = "res/qenomj/audio/tracks.json";
+var excluded = [];
+if (fs.exists(manifest)) {
+    var tracks = Json.parse(fs.readText(manifest)).tracks;
+    if (tracks != null) {
+        for (track in tracks) {
+            if (track == null || track.file == null || track.file == "" || track.web == true) continue;
+            var file = StringTools.replace(track.file, "\\", "/");
+            excluded.push(StringTools.startsWith(file, "qenomj/") ? file : "qenomj/audio/" + file);
+        }
+    }
+}
+
+// Keep unchanged files in place so qbt can reuse the resource pack.
+function sync(prefix) {
+    var src = source + "/" + prefix;
+    var dst = "build/web-res/" + prefix;
+    fs.mkdir(dst);
+    var expected = [];
+    if (fs.exists(src)) {
+        for (name in fs.list(src)) {
+            if (StringTools.endsWith(name, ".svg") || excluded.indexOf(prefix + name) >= 0) continue;
+            expected.push(name);
+            if (fs.isDirectory(src + name)) {
+                sync(prefix + name + "/");
+            } else if (!fs.exists(dst + name) || fs.sha256(src + name) != fs.sha256(dst + name)) {
+                fs.copyFile(src + name, dst + name);
+            }
+        }
+    }
+    // Automate removes regular files only. Empty directories can stay.
+    for (name in fs.list(dst)) {
+        if (expected.indexOf(name) >= 0) continue;
+        if (fs.isDirectory(dst + name)) sync(prefix + name + "/");
+        else fs.removeFile(dst + name);
+    }
+}
+
+sync("");
+log("Staged web resources in build/web-res (excluded " + excluded.length + " non-web tracks).");

@@ -1,0 +1,111 @@
+{
+  "global": {
+    "defaultTarget": "hl",
+    "engineResources": [
+      "ui/themes"
+    ],
+    "flags": [
+      "-cp src",
+      "-lib qenesis"
+    ],
+    "targets": {
+      "hl": {
+        "flags": [
+          "-hl build/{{ENTRY}}.hl"
+        ],
+        "artifact": "build/{{ENTRY}}.hl",
+        "run": {
+          "command": "{{HL}} build/{{ENTRY}}.hl"
+        }
+      },
+      "html5": {
+        "flags": [
+          "-js build/www/{{ENTRY}}/{{ENTRY}}.js"
+        ],
+        "artifact": "build/www/{{ENTRY}}/{{ENTRY}}.js",
+        "template": {
+          "source": "templates/www/template.html",
+          "output": "build/www/{{ENTRY}}/index.html",
+          "replacements": {
+            "TITLE": "{{TITLE}}",
+            "JS_ENTRY": "{{ENTRY}}.js"
+          }
+        },
+        "run": {
+          "serve": "build/www/{{ENTRY}}"
+        }
+      }
+    }
+  },
+  "entries": {
+    "qenomj": {
+      "title": "Oh Mah Jong",
+      "icon": "icons/icon_1024.png",
+      "preBuild": [
+        "qbt automate tools/convert/stage_web_res.hscript"
+      ],
+      "flags": [
+        "-main qenomj.App",
+        "-lib heaps",
+        "-D windowSize=1920x1080",
+        "-D resourcesPath={{RES}}",
+        "-D userDataApp=OhMahJong",
+        "-debug"
+      ],
+      "targets": {
+        "hl": {
+          "flags": [
+            "-D updateCheckUrl=https://mjupdates.opengamestudio.org",
+            "-lib hlsdl",
+            "-lib hlopenal",
+            "-lib hscript:2.7.0",
+            "-D hscriptPos",
+            "-D windowFitDisplay=aspect"
+          ]
+        },
+        "html5": {
+          "flags": [
+            "-D updateCheckUrl=https://mjupdates.opengamestudio.org",
+            "-D resourcesPath=build/web-res",
+            "--dce no",
+            "-lib stb_ogg_sound"
+          ]
+        },
+        "ios": {
+          "flags": [
+            "-D ios",
+            "-lib hscript:2.7.0",
+            "-D hscriptPos",
+            "-D hxsl_fragment_highp",
+            "--macro qenomj.editor.MobileLinkBuild.configure()"
+          ],
+          "bundle": {
+            "id": "org.opengamestudio.omj",
+            "orientations": [
+              "landscapeLeft",
+              "landscapeRight"
+            ],
+            "icon": "icons/icon_1024.png"
+          }
+        },
+        "android": {
+          "flags": [
+            "-D android",
+            "-lib hscript:2.7.0",
+            "-D hscriptPos",
+            "-D hxsl_fragment_highp",
+            "--macro qenomj.editor.MobileLinkBuild.configure()"
+          ],
+          "app": {
+            "id": "org.opengamestudio.omj",
+            "orientations": [
+              "landscapeLeft",
+              "landscapeRight"
+            ],
+            "icon": "icons/icon_192.png"
+          }
+        }
+      }
+    }
+  }
+}

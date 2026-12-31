@@ -1,0 +1,122 @@
+{
+	"format": "qenesis-scene3d",
+	"root": {
+		"type": "qenesis.scene3d.SceneLayer3d",
+		"id": "root",
+		"children": [
+			{
+				"type": "qenesis.scene3d.SceneModel3d",
+				"id": "leftPine",
+				"props": {
+					"resourcePath": "qenomj/scenes/new_year/kadomatsu.hmd",
+					"x": -51,
+					"y": 98,
+					"z": -17,
+					"scaleX": 1.65,
+					"scaleY": 1.65,
+					"scaleZ": 1.65,
+					"vertexColors": true,
+					"materialDef": {
+						"castShadows": false,
+						"receiveShadows": false,
+						"lit": false
+					}
+				}
+			},
+			{
+				"type": "qenesis.scene3d.SceneModel3d",
+				"id": "rightPine",
+				"props": {
+					"resourcePath": "qenomj/scenes/new_year/kadomatsu.hmd",
+					"x": 51,
+					"y": 98,
+					"z": -17,
+					"scaleX": 1.65,
+					"scaleY": 1.65,
+					"scaleZ": 1.65,
+					"vertexColors": true,
+					"materialDef": {
+						"castShadows": false,
+						"receiveShadows": false,
+						"lit": false
+					}
+				}
+			},
+			{
+				"type": "qenesis.scene3d.SceneModel3d",
+				"id": "offering",
+				"props": {
+					"resourcePath": "qenomj/scenes/new_year/mochi.hmd",
+					"z": -16.9,
+					"scaleX": 1.31,
+					"scaleY": 1.31,
+					"scaleZ": 1.31,
+					"vertexColors": true,
+					"materialDef": {
+						"castShadows": false,
+						"receiveShadows": false,
+						"lit": false
+					},
+					"x": -59,
+					"y": 14
+				}
+			},
+			{
+				"type": "qenesis.scene3d.SceneModel3d",
+				"id": "plum",
+				"props": {
+					"resourcePath": "qenomj/scenes/new_year/vase.hmd",
+					"z": -16.9,
+					"scaleX": 0.87,
+					"scaleY": 0.87,
+					"scaleZ": 0.87,
+					"vertexColors": true,
+					"materialDef": {
+						"castShadows": false,
+						"receiveShadows": false,
+						"lit": false
+					},
+					"x": 59,
+					"y": 14
+				}
+			},
+			{
+				"type": "qenesis.scene3d.SceneLayer3d",
+				"id": "shimekazari",
+				"props": {
+					"x": 0,
+					"y": 109,
+					"z": 82
+				}
+			},
+			{
+				"type": "qenesis.scene3d.SceneLayer3d",
+				"id": "beam",
+				"props": {
+					"x": 0,
+					"y": 112,
+					"z": 105
+				}
+			},
+			{
+				"type": "qenesis.scene3d.SceneLayer3d",
+				"id": "leftString",
+				"props": {
+					"x": -65,
+					"y": 0,
+					"z": -15.3
+				}
+			},
+			{
+				"type": "qenesis.scene3d.SceneLayer3d",
+				"id": "rightString",
+				"props": {
+					"x": 65,
+					"y": 0,
+					"z": -15.3
+				}
+			}
+		]
+	},
+	"version": 1
+}

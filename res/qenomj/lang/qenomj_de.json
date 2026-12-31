@@ -1,0 +1,1125 @@
+{
+ "lang": "de",
+ "translations": [
+  {
+   "key": "Graphics:",
+   "value": "Grafik:"
+  },
+  {
+   "key": "Low",
+   "value": "Niedrig"
+  },
+  {
+   "key": "High",
+   "value": "Hoch"
+  },
+  {
+   "key": "Windowed",
+   "value": "Fenstermodus"
+  },
+  {
+   "key": "Fullscreen",
+   "value": "Vollbild"
+  },
+  {
+   "key": "Sounds:",
+   "value": "Soundeffekte:"
+  },
+  {
+   "key": "(graphics changes after restart)",
+   "value": "(Grafikänderungen gelten nach einem Neustart)"
+  },
+  {
+   "key": "(difficulty for a new game)",
+   "value": "(für neue Spiele)"
+  },
+  {
+   "key": "32 Columns",
+   "value": "32 Säulen"
+  },
+  {
+   "key": "4 Winds",
+   "value": "4 Winde"
+  },
+  {
+   "key": "ABOUT OH MAH JONG",
+   "value": "ÜBER OH MAH JONG"
+  },
+  {
+   "key": "Altar",
+   "value": "Altar"
+  },
+  {
+   "key": "Apply settings",
+   "value": "Übernehmen"
+  },
+  {
+   "key": "Auto",
+   "value": "Automatisch"
+  },
+  {
+   "key": "Auto camera:",
+   "value": "Auto-Kamera:"
+  },
+  {
+   "key": "Bat",
+   "value": "Fledermaus"
+  },
+  {
+   "key": "Camera:",
+   "value": "Kamera:"
+  },
+  {
+   "key": "Classic",
+   "value": "Klassisch"
+  },
+  {
+   "key": "Default",
+   "value": "Standard"
+  },
+  {
+   "key": "Difficulty:",
+   "value": "Stufe:"
+  },
+  {
+   "key": "Easy",
+   "value": "Leicht"
+  },
+  {
+   "key": "FAILURE",
+   "value": "VERLOREN"
+  },
+  {
+   "key": "Flowers",
+   "value": "Blumen"
+  },
+  {
+   "key": "Galaxy",
+   "value": "Galaxie"
+  },
+  {
+   "key": "Hard",
+   "value": "Schwer"
+  },
+  {
+   "key": "Helios",
+   "value": "Helios"
+  },
+  {
+   "key": "It can be solved. We checked.",
+   "value": "Gib nicht auf. Es ist lösbar. Wir haben es geprüft."
+  },
+  {
+   "key": "Language:",
+   "value": "Sprache:"
+  },
+  {
+   "key": "Large",
+   "value": "Groß"
+  },
+  {
+   "key": "Large x2",
+   "value": "Groß x2"
+  },
+  {
+   "key": "Large x3",
+   "value": "Groß x3"
+  },
+  {
+   "key": "Layout:",
+   "value": "Aufbau:"
+  },
+  {
+   "key": "Loading",
+   "value": "Laden"
+  },
+  {
+   "key": "Mahjong",
+   "value": "Mahjong"
+  },
+  {
+   "key": "Manual",
+   "value": "Manuell"
+  },
+  {
+   "key": "Maya",
+   "value": "Maya"
+  },
+  {
+   "key": "Medium",
+   "value": "Mittel"
+  },
+  {
+   "key": "Medium x2",
+   "value": "Mittel x2"
+  },
+  {
+   "key": "Medium x3",
+   "value": "Mittel x3"
+  },
+  {
+   "key": "Mode:",
+   "value": "Modus:"
+  },
+  {
+   "key": "Music:",
+   "value": "Musik:"
+  },
+  {
+   "key": "Neo",
+   "value": "Neo"
+  },
+  {
+   "key": "New Year",
+   "value": "Neujahr"
+  },
+  {
+   "key": "No Music",
+   "value": "Keine Musik"
+  },
+  {
+   "key": "Off",
+   "value": "Aus"
+  },
+  {
+   "key": "Pirates",
+   "value": "Piraten"
+  },
+  {
+   "key": "Play again",
+   "value": "Noch mal spielen"
+  },
+  {
+   "key": "Possible moves:",
+   "value": "Mögliche Züge:"
+  },
+  {
+   "key": "Relaxing",
+   "value": "Entspannt"
+  },
+  {
+   "key": "Retry",
+   "value": "Erneut versuchen"
+  },
+  {
+   "key": "Robot",
+   "value": "Roboter"
+  },
+  {
+   "key": "Room",
+   "value": "Zimmer"
+  },
+  {
+   "key": "New Year's Eve",
+   "value": "Silvester"
+  },
+  {
+   "key": "Room Cubemap",
+   "value": "Zimmerpanorama"
+  },
+  {
+   "key": "Scene:",
+   "value": "Szene:"
+  },
+  {
+   "key": "SETTINGS",
+   "value": "EINSTELLUNGEN"
+  },
+  {
+   "key": "Shield",
+   "value": "Schild"
+  },
+  {
+   "key": "Shisen-Sho",
+   "value": "Shisen-Sho"
+  },
+  {
+   "key": "Shisen-Sho with gravity",
+   "value": "Shisen-Sho mit Schwerkraft"
+  },
+  {
+   "key": "Slight",
+   "value": "Mittel"
+  },
+  {
+   "key": "Small",
+   "value": "Klein"
+  },
+  {
+   "key": "Small x2",
+   "value": "Klein x2"
+  },
+  {
+   "key": "Small x3",
+   "value": "Klein x3"
+  },
+  {
+   "key": "Strong",
+   "value": "Stark"
+  },
+  {
+   "key": "The Turtle",
+   "value": "Schildkröte"
+  },
+  {
+   "key": "Tile theme:",
+   "value": "Steindesign:"
+  },
+  {
+   "key": "Tiles to remove:",
+   "value": "Entfernte Steine:"
+  },
+  {
+   "key": "Try another seed",
+   "value": "Anderer Startwert"
+  },
+  {
+   "key": "VICTORY",
+   "value": "GEWONNEN"
+  },
+  {
+   "key": "Weak",
+   "value": "Schwach"
+  },
+  {
+   "key": "about_text",
+   "value": "Version {version}\\nEine Neuauflage von OGS Mahjong 1.0 des OpenGameStudio-Teams.\\n\\nEntwicklung:\\nIvan \"KaiSD\" Korystin, Michael \"kornerr\" Kapelko\\n\\nDas ursprüngliche OGS Mahjong-Team:\\nVielen Dank an Anton Chernov und Timur Malikin für die 3D-Modelle.\\n\\nMusik: Kevin MacLeod (CC BY 4.0)\\nTon: junggle, Wolfsinger, FreqMan (CC BY 4.0), KorgMS2000B\\nErstellt mit Qenesis 0.5, Haxe und Heaps.\\n\\nCode: MIT. Originalinhalte: CC BY 4.0.\\nFür Inhalte Dritter gelten deren eigene Lizenzen.\\n\\nDatenschutz: Das Spiel erfasst keine personenbezogenen Daten. Einstellungen, Statistiken und Aufbauten bleiben auf deinem Gerät."
+  },
+  {
+   "key": "NEW VERSION AVAILABLE",
+   "value": "NEUE VERSION VERFÜGBAR"
+  },
+  {
+   "key": "Version (0) is available. You have version (1).",
+   "value": "Version (0) ist verfügbar. Du hast Version (1)."
+  },
+  {
+   "key": "Download",
+   "value": "Herunterladen"
+  },
+  {
+   "key": "Later",
+   "value": "Später"
+  },
+  {
+   "key": "Layout creator",
+   "value": "Editor"
+  },
+  {
+   "key": "New layout",
+   "value": "Neuer Aufbau"
+  },
+  {
+   "key": "Untitled layout",
+   "value": "Unbenannter Aufbau"
+  },
+  {
+   "key": "Tool: Place",
+   "value": "Steine setzen"
+  },
+  {
+   "key": "Tool: Remove",
+   "value": "Steine entfernen"
+  },
+  {
+   "key": "Clear",
+   "value": "Leeren"
+  },
+  {
+   "key": "Tiles:",
+   "value": "Steine:"
+  },
+  {
+   "key": "Play",
+   "value": "Spielen"
+  },
+  {
+   "key": "Save",
+   "value": "Speichern"
+  },
+  {
+   "key": "SAVE LAYOUT",
+   "value": "AUFBAU SPEICHERN"
+  },
+  {
+   "key": "My Layouts",
+   "value": "Meine Aufbauten"
+  },
+  {
+   "key": "Import layout",
+   "value": "Aufbau importieren"
+  },
+  {
+   "key": "Layout preview",
+   "value": "Vorschau"
+  },
+  {
+   "key": "Save a copy",
+   "value": "Kopie speichern"
+  },
+  {
+   "key": "Edit geometry",
+   "value": "Anordnung ändern"
+  },
+  {
+   "key": "This opens a new draft with the same tile positions. The game will deal tiles using the current difficulty rules.",
+   "value": "Ein neuer Entwurf übernimmt die Steinpositionen. Die Steine werden gemäß der aktuellen Schwierigkeit verteilt."
+  },
+  {
+   "key": "Could not open the layout. (0)",
+   "value": "Aufbau konnte nicht geöffnet werden. (0)"
+  },
+  {
+   "key": "Save As...",
+   "value": "Speichern unter..."
+  },
+  {
+   "key": "Export layout...",
+   "value": "Aufbau exportieren..."
+  },
+  {
+   "key": "Share layout...",
+   "value": "Aufbau teilen..."
+  },
+  {
+   "key": "Share layout",
+   "value": "Aufbau teilen"
+  },
+  {
+   "key": "Share",
+   "value": "Teilen"
+  },
+  {
+   "key": "Paste code...",
+   "value": "Code einfügen..."
+  },
+  {
+   "key": "Layout code copied.",
+   "value": "Aufbaucode kopiert."
+  },
+  {
+   "key": "Share link",
+   "value": "Link teilen"
+  },
+  {
+   "key": "Share code",
+   "value": "Code teilen"
+  },
+  {
+   "key": "Copy link",
+   "value": "Link kopieren"
+  },
+  {
+   "key": "Scan with another device.",
+   "value": "Mit einem anderen Gerät scannen."
+  },
+  {
+   "key": "This layout link is too long for a QR code.",
+   "value": "Dieser Link ist zu lang für einen QR-Code."
+  },
+  {
+   "key": "Layout link copied.",
+   "value": "Link zum Aufbau kopiert."
+  },
+  {
+   "key": "The text could not be copied.",
+   "value": "Text konnte nicht kopiert werden."
+  },
+  {
+   "key": "The layout could not be shared. (0)",
+   "value": "Aufbau konnte nicht geteilt werden. (0)"
+  },
+  {
+   "key": "The layout code is too large.",
+   "value": "Aufbaucode zu groß."
+  },
+  {
+   "key": "Invalid layout code or link.",
+   "value": "Ungültiger Aufbaucode oder Link."
+  },
+  {
+   "key": "SAVE LAYOUT AS",
+   "value": "AUFBAU SPEICHERN UNTER"
+  },
+  {
+   "key": "Save a new board in My Layouts.",
+   "value": "Neuen Aufbau unter \"Meine Aufbauten\" speichern."
+  },
+  {
+   "key": "Layout saved.",
+   "value": "Aufbau gespeichert."
+  },
+  {
+   "key": "No saved layouts yet.",
+   "value": "Noch keine Aufbauten gespeichert."
+  },
+  {
+   "key": "(0) tiles",
+   "value": "(0) [0:Stein|Steine]"
+  },
+  {
+   "key": "(0) tiles. An even number is required to play.",
+   "value": "Steinzahl: (0). Zum Spielen muss sie gerade sein."
+  },
+  {
+   "key": "This layout has no tiles.",
+   "value": "Dieser Aufbau enthält keine Steine."
+  },
+  {
+   "key": "Previous",
+   "value": "Zurück"
+  },
+  {
+   "key": "Next",
+   "value": "Weiter"
+  },
+  {
+   "key": "Edit",
+   "value": "Bearbeiten"
+  },
+  {
+   "key": "Rename",
+   "value": "Umbenennen"
+  },
+  {
+   "key": "RENAME LAYOUT",
+   "value": "AUFBAU UMBENENNEN"
+  },
+  {
+   "key": "The layout was not renamed: (0)",
+   "value": "Umbenennen fehlgeschlagen. (0)"
+  },
+  {
+   "key": "Delete",
+   "value": "Löschen"
+  },
+  {
+   "key": "Delete \"(0)\" from My Layouts?",
+   "value": "\"(0)\" aus \"Meine Aufbauten\" löschen?"
+  },
+  {
+   "key": "The layout was not deleted: (0)",
+   "value": "Löschen fehlgeschlagen. (0)"
+  },
+  {
+   "key": "Discard",
+   "value": "Verwerfen"
+  },
+  {
+   "key": "Discard unsaved changes to the current layout?",
+   "value": "Ungespeicherte Änderungen an diesem Aufbau verwerfen?"
+  },
+  {
+   "key": "Export",
+   "value": "Exportieren"
+  },
+  {
+   "key": "The layout was not exported: (0)",
+   "value": "Export fehlgeschlagen. (0)"
+  },
+  {
+   "key": "Name:",
+   "value": "Name:"
+  },
+  {
+   "key": "OK",
+   "value": "OK"
+  },
+  {
+   "key": "Exit",
+   "value": "Beenden"
+  },
+  {
+   "key": "Back to editor",
+   "value": "Zum Editor"
+  },
+  {
+   "key": "The layout has unsaved changes. Exit anyway?",
+   "value": "Ungespeicherte Änderungen. Trotzdem beenden?"
+  },
+  {
+   "key": "Place some tiles first.",
+   "value": "Setze zuerst ein paar Steine."
+  },
+  {
+   "key": "The layout has (0) tiles. Tiles are removed in pairs, so add or remove one to play it.",
+   "value": "Steinzahl: (0). Steine werden paarweise entfernt. Füge einen hinzu oder entferne einen, um zu spielen."
+  },
+  {
+   "key": "Saving layouts needs the desktop or the web version of the game.",
+   "value": "Aufbauten lassen sich nur am Computer oder im Browser speichern."
+  },
+  {
+   "key": "The layout is saved to res/qenomj/layouts in the game's folder.",
+   "value": "Der Aufbau wird unter res/qenomj/layouts im Spielordner gespeichert."
+  },
+  {
+   "key": "The layout file is downloaded. Put it into res/qenomj/layouts to add it to the game.",
+   "value": "Verschiebe die heruntergeladene Datei nach res/qenomj/layouts, um den Aufbau hinzuzufügen."
+  },
+  {
+   "key": "Enter a name for the layout.",
+   "value": "Gib dem Aufbau einen Namen."
+  },
+  {
+   "key": "A layout file \"(0)\" exists already. Press Save again to replace it.",
+   "value": "Die Datei \"(0)\" existiert bereits. Zum Ersetzen erneut speichern."
+  },
+  {
+   "key": "The layout was not saved: (0)",
+   "value": "Speichern fehlgeschlagen. (0)"
+  },
+  {
+   "key": "Saved to (0).",
+   "value": "Unter (0) gespeichert."
+  },
+  {
+   "key": "Downloaded (0).",
+   "value": "(0) heruntergeladen."
+  },
+  {
+   "key": "Tool: Camera",
+   "value": "Kamera"
+  },
+  {
+   "key": "Statistics",
+   "value": "Statistik"
+  },
+  {
+   "key": "MATCH STATISTICS",
+   "value": "SPIELSTATISTIK"
+  },
+  {
+   "key": "STATISTICS",
+   "value": "STATISTIK"
+  },
+  {
+   "key": "Result:",
+   "value": "Ergebnis:"
+  },
+  {
+   "key": "Tiles removed:",
+   "value": "Entfernte Steine:"
+  },
+  {
+   "key": "Moves made:",
+   "value": "Züge:"
+  },
+  {
+   "key": "Hints used:",
+   "value": "Tipps genutzt:"
+  },
+  {
+   "key": "Undos used:",
+   "value": "Rücknahmen:"
+  },
+  {
+   "key": "Time:",
+   "value": "Zeit:"
+  },
+  {
+   "key": "Seed:",
+   "value": "Startwert:"
+  },
+  {
+   "key": "Victory",
+   "value": "Sieg"
+  },
+  {
+   "key": "Failure",
+   "value": "Niederlage"
+  },
+  {
+   "key": "Screenshot",
+   "value": "Bildschirmfoto"
+  },
+  {
+   "key": "About",
+   "value": "Über das Spiel"
+  },
+  {
+   "key": "LICENSES",
+   "value": "LIZENZEN"
+  },
+  {
+   "key": "Close",
+   "value": "Schließen"
+  },
+  {
+   "key": "All layouts",
+   "value": "Alle Aufbauten"
+  },
+  {
+   "key": "Date",
+   "value": "Datum"
+  },
+  {
+   "key": "Layout",
+   "value": "Aufbau"
+  },
+  {
+   "key": "Difficulty",
+   "value": "Stufe"
+  },
+  {
+   "key": "Result",
+   "value": "Ergebnis"
+  },
+  {
+   "key": "Tiles removed",
+   "value": "Entfernt"
+  },
+  {
+   "key": "Time",
+   "value": "Zeit"
+  },
+  {
+   "key": "Hints",
+   "value": "Tipps"
+  },
+  {
+   "key": "Undos",
+   "value": "Rücknahmen"
+  },
+  {
+   "key": "Matches:",
+   "value": "Spiele:"
+  },
+  {
+   "key": "Victories:",
+   "value": "Siege:"
+  },
+  {
+   "key": "Best time:",
+   "value": "Bestzeit:"
+  },
+  {
+   "key": "No finished matches here yet.",
+   "value": "Noch keine beendeten Spiele."
+  },
+  {
+   "key": "Screenshots need the desktop or the web version of the game.",
+   "value": "Bildschirmfotos sind nur am Computer oder im Browser möglich."
+  },
+  {
+   "key": "Choose where to share the screenshot.",
+   "value": "Wähle, wo du das Bildschirmfoto teilen möchtest."
+  },
+  {
+   "key": "The screenshot was not shared: (0)",
+   "value": "Bildschirmfoto nicht geteilt. (0)"
+  },
+  {
+   "key": "The screenshot was not saved: (0)",
+   "value": "Bildschirmfoto nicht gespeichert. (0)"
+  },
+  {
+   "key": "Undo",
+   "value": "Rückgängig"
+  },
+  {
+   "key": "Game code:",
+   "value": "Spielcode:"
+  },
+  {
+   "key": "Copy code",
+   "value": "Code kopieren"
+  },
+  {
+   "key": "The code (0) was copied.",
+   "value": "Code (0) kopiert."
+  },
+  {
+   "key": "The code could not be copied.",
+   "value": "Code konnte nicht kopiert werden."
+  },
+  {
+   "key": "Start from code...",
+   "value": "Mit Code starten..."
+  },
+  {
+   "key": "START FROM CODE",
+   "value": "MIT CODE STARTEN"
+  },
+  {
+   "key": "Enter a game code or a layout code. Links also work.",
+   "value": "Gib einen Spiel- oder Aufbaucode ein. Links gehen auch."
+  },
+  {
+   "key": "Copy game code",
+   "value": "Spielcode kopieren"
+  },
+  {
+   "key": "Game code",
+   "value": "Spielcode"
+  },
+  {
+   "key": "Layout code",
+   "value": "Aufbaucode"
+  },
+  {
+   "key": "Could not open the link or code. (0)",
+   "value": "Link oder Code konnte nicht geöffnet werden. (0)"
+  },
+  {
+   "key": "The link or code is too large.",
+   "value": "Link oder Code zu groß."
+  },
+  {
+   "key": "The challenge code is too large.",
+   "value": "Herausforderungscode zu groß."
+  },
+  {
+   "key": "Invalid challenge code or link.",
+   "value": "Ungültiger Code oder Link zur Herausforderung."
+  },
+  {
+   "key": "Invalid challenge grid.",
+   "value": "Ungültiges Spielfeld."
+  },
+  {
+   "key": "Unsupported challenge format version.",
+   "value": "Diese Version des Herausforderungsformats wird nicht unterstützt."
+  },
+  {
+   "key": "Unsupported challenge generation version.",
+   "value": "Diese Version der Herausforderungserzeugung wird nicht unterstützt."
+  },
+  {
+   "key": "There is no text to paste.",
+   "value": "Kein Text zum Einfügen."
+  },
+  {
+   "key": "Start",
+   "value": "Starten"
+  },
+  {
+   "key": "Paste",
+   "value": "Einfügen"
+  },
+  {
+   "key": "This is not a game code. Check it and try again.",
+   "value": "Ungültiger Spielcode. Prüfe ihn und versuche es erneut."
+  },
+  {
+   "key": "This layout is not on this device. Save it from its layout code first.",
+   "value": "Dieser Aufbau fehlt auf dem Gerät. Speichere ihn zuerst mit dem Aufbaucode."
+  },
+  {
+   "key": "The layout is damaged or is not supported.",
+   "value": "Der Aufbau ist beschädigt oder wird nicht unterstützt."
+  },
+  {
+   "key": "Unknown error.",
+   "value": "Unbekannter Fehler."
+  },
+  {
+   "key": "Invalid QMJL checksum",
+   "value": "Die Aufbaudaten sind beschädigt oder unvollständig."
+  },
+  {
+   "key": "Invalid QMJL payload length",
+   "value": "Die Aufbaudaten sind beschädigt oder unvollständig."
+  },
+  {
+   "key": "Truncated QMJL payload",
+   "value": "Die Aufbaudaten sind beschädigt oder unvollständig."
+  },
+  {
+   "key": "Unsupported QMJL version",
+   "value": "Diese Version des Aufbauformats wird nicht unterstützt."
+  },
+  {
+   "key": "Unknown QMJL flags",
+   "value": "Diese Version des Aufbauformats wird nicht unterstützt."
+  },
+  {
+   "key": "Unsupported KMahjongg map version",
+   "value": "Diese Version des KMahjongg-Formats wird nicht unterstützt."
+  },
+  {
+   "key": "QMJL text length is outside the allowed bounds",
+   "value": "Der Name ist zu lang."
+  },
+  {
+   "key": "QMJL UTF-8 length is outside the allowed bounds",
+   "value": "Der Name ist zu lang."
+  },
+  {
+   "key": "Invalid layout name",
+   "value": "Dieser Name ist nicht zulässig."
+  },
+  {
+   "key": "Invalid QMJL Unicode text",
+   "value": "Dieser Name ist nicht zulässig."
+  },
+  {
+   "key": "Layout has no tiles",
+   "value": "Dieser Aufbau enthält keine Steine."
+  },
+  {
+   "key": "Layout has too many tiles",
+   "value": "Dieser Aufbau hat zu viele Steine."
+  },
+  {
+   "key": "Invalid QMJL dimensions or tile count",
+   "value": "Dieser Aufbau ist zu groß."
+  },
+  {
+   "key": "QMJL payload exceeds the size limit",
+   "value": "Dieser Aufbau ist zu groß."
+  },
+  {
+   "key": "Unsupported layout rule set",
+   "value": "Dieser Aufbau erfordert nicht verfügbare Regeln."
+  },
+  {
+   "key": "Unsupported layout tile face",
+   "value": "Dieser Aufbau enthält nicht verfügbare Steine."
+  },
+  {
+   "key": "Layout file is too large",
+   "value": "Die Datei ist zu groß."
+  },
+  {
+   "key": "The layout file could not be opened",
+   "value": "Datei konnte nicht geöffnet werden."
+  },
+  {
+   "key": "The layout file could not be read",
+   "value": "Datei konnte nicht gelesen werden."
+  },
+  {
+   "key": "The layout file could not be written",
+   "value": "Datei konnte nicht geschrieben werden."
+  },
+  {
+   "key": "A file with that name already exists",
+   "value": "Eine Datei dieses Namens existiert bereits."
+  },
+  {
+   "key": "A layout file picker is already open",
+   "value": "Eine andere Dateiauswahl ist noch offen."
+  },
+  {
+   "key": "Another file choice is still open.",
+   "value": "Eine andere Dateiauswahl ist noch offen."
+  },
+  {
+   "key": "The layout file picker could not be opened",
+   "value": "Dateiauswahl nicht möglich. Versuche es erneut."
+  },
+  {
+   "key": "The file picker cannot be shown now.",
+   "value": "Dateiauswahl nicht möglich. Versuche es erneut."
+  },
+  {
+   "key": "The share sheet cannot be shown.",
+   "value": "Teilen derzeit nicht möglich. Versuche es erneut."
+  },
+  {
+   "key": "The local layout could not be found.",
+   "value": "Dieser Aufbau ist nicht mehr unter \"Meine Aufbauten\" zu finden."
+  },
+  {
+   "key": "The local layout library could not be read.",
+   "value": "Gespeicherte Aufbauten konnten nicht gelesen werden."
+  },
+  {
+   "key": "The local layout library could not be written.",
+   "value": "Aufbauten konnten nicht auf diesem Gerät gespeichert werden."
+  },
+  {
+   "key": "The local layout library uses an unsupported version.",
+   "value": "Die Aufbauten wurden mit einer anderen Spielversion gespeichert."
+  },
+  {
+   "key": "Save your progress before exiting?",
+   "value": "Fortschritt vor dem Beenden speichern?"
+  },
+  {
+   "key": "Save and exit",
+   "value": "Speichern und beenden"
+  },
+  {
+   "key": "Exit without saving",
+   "value": "Ohne Speichern beenden"
+  },
+  {
+   "key": "Cancel",
+   "value": "Abbrechen"
+  },
+  {
+   "key": "Could not save your progress.",
+   "value": "Fortschritt konnte nicht gespeichert werden."
+  },
+  {
+   "key": "Previous track",
+   "value": "Voriger Titel"
+  },
+  {
+   "key": "Play music",
+   "value": "Musik abspielen"
+  },
+  {
+   "key": "Stop music",
+   "value": "Musik stoppen"
+  },
+  {
+   "key": "Next track",
+   "value": "Nächster Titel"
+  },
+  {
+   "key": "X-shaped",
+   "value": "X-Form"
+  },
+  {
+   "key": "Alien",
+   "value": "Außerirdischer"
+  },
+  {
+   "key": "Arena",
+   "value": "Arena"
+  },
+  {
+   "key": "Arrow",
+   "value": "Pfeil"
+  },
+  {
+   "key": "Atlantis",
+   "value": "Atlantis"
+  },
+  {
+   "key": "Balance",
+   "value": "Gleichgewicht"
+  },
+  {
+   "key": "Bicycle",
+   "value": "Fahrrad"
+  },
+  {
+   "key": "Butterfly",
+   "value": "Schmetterling"
+  },
+  {
+   "key": "Castle",
+   "value": "Burg"
+  },
+  {
+   "key": "Cat",
+   "value": "Katze"
+  },
+  {
+   "key": "Chains",
+   "value": "Ketten"
+  },
+  {
+   "key": "Checkered",
+   "value": "Karomuster"
+  },
+  {
+   "key": "Chip",
+   "value": "Chip"
+  },
+  {
+   "key": "Crab",
+   "value": "Krabbe"
+  },
+  {
+   "key": "Dog",
+   "value": "Hund"
+  },
+  {
+   "key": "Dragon",
+   "value": "Drache"
+  },
+  {
+   "key": "Eagle",
+   "value": "Adler"
+  },
+  {
+   "key": "Eye",
+   "value": "Auge"
+  },
+  {
+   "key": "Girl",
+   "value": "Mädchen"
+  },
+  {
+   "key": "Grail",
+   "value": "Gral"
+  },
+  {
+   "key": "Grid",
+   "value": "Gitter"
+  },
+  {
+   "key": "Key",
+   "value": "Schlüssel"
+  },
+  {
+   "key": "Mask",
+   "value": "Maske"
+  },
+  {
+   "key": "Maze",
+   "value": "Labyrinth"
+  },
+  {
+   "key": "Penta",
+   "value": "Penta"
+  },
+  {
+   "key": "Pyramid",
+   "value": "Pyramide"
+  },
+  {
+   "key": "Rocket",
+   "value": "Rakete"
+  },
+  {
+   "key": "Star",
+   "value": "Stern"
+  },
+  {
+   "key": "Star Ship",
+   "value": "Raumschiff"
+  },
+  {
+   "key": "Swirl",
+   "value": "Wirbel"
+  },
+  {
+   "key": "Temple",
+   "value": "Tempel"
+  },
+  {
+   "key": "The Door",
+   "value": "Tür"
+  },
+  {
+   "key": "Theatre",
+   "value": "Theater"
+  },
+  {
+   "key": "The bug",
+   "value": "Käfer"
+  },
+  {
+   "key": "Tomb",
+   "value": "Grabmal"
+  },
+  {
+   "key": "Tower",
+   "value": "Turm"
+  },
+  {
+   "key": "Volcano",
+   "value": "Vulkan"
+  },
+  {
+   "key": "Well",
+   "value": "Brunnen"
+  }
+ ]
+}

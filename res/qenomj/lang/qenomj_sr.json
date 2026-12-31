@@ -1,0 +1,1125 @@
+{
+ "lang": "sr",
+ "translations": [
+  {
+   "key": "Graphics:",
+   "value": "Grafika:"
+  },
+  {
+   "key": "Low",
+   "value": "Niska"
+  },
+  {
+   "key": "High",
+   "value": "Visoka"
+  },
+  {
+   "key": "Windowed",
+   "value": "U prozoru"
+  },
+  {
+   "key": "Fullscreen",
+   "value": "Ceo ekran"
+  },
+  {
+   "key": "Sounds:",
+   "value": "Zvukovi:"
+  },
+  {
+   "key": "(graphics changes after restart)",
+   "value": "(promene grafike važe posle ponovnog pokretanja)"
+  },
+  {
+   "key": "(difficulty for a new game)",
+   "value": "(težina za novu partiju)"
+  },
+  {
+   "key": "32 Columns",
+   "value": "32 stuba"
+  },
+  {
+   "key": "4 Winds",
+   "value": "4 vetra"
+  },
+  {
+   "key": "ABOUT OH MAH JONG",
+   "value": "O IGRI OH MAH JONG"
+  },
+  {
+   "key": "Altar",
+   "value": "Oltar"
+  },
+  {
+   "key": "Apply settings",
+   "value": "Primeni"
+  },
+  {
+   "key": "Auto",
+   "value": "Automatski"
+  },
+  {
+   "key": "Auto camera:",
+   "value": "Automatska kamera:"
+  },
+  {
+   "key": "Bat",
+   "value": "Slepi miš"
+  },
+  {
+   "key": "Camera:",
+   "value": "Kamera:"
+  },
+  {
+   "key": "Classic",
+   "value": "Klasično"
+  },
+  {
+   "key": "Default",
+   "value": "Podrazumevano"
+  },
+  {
+   "key": "Difficulty:",
+   "value": "Težina:"
+  },
+  {
+   "key": "Easy",
+   "value": "Lako"
+  },
+  {
+   "key": "FAILURE",
+   "value": "PORAZ"
+  },
+  {
+   "key": "Flowers",
+   "value": "Cveće"
+  },
+  {
+   "key": "Galaxy",
+   "value": "Galaksija"
+  },
+  {
+   "key": "Hard",
+   "value": "Teško"
+  },
+  {
+   "key": "Helios",
+   "value": "Helios"
+  },
+  {
+   "key": "It can be solved. We checked.",
+   "value": "Ne odustaj. Postoji rešenje. Proverili smo."
+  },
+  {
+   "key": "Language:",
+   "value": "Jezik:"
+  },
+  {
+   "key": "Large",
+   "value": "Veliki"
+  },
+  {
+   "key": "Large x2",
+   "value": "Veliki x2"
+  },
+  {
+   "key": "Large x3",
+   "value": "Veliki x3"
+  },
+  {
+   "key": "Layout:",
+   "value": "Raspored:"
+  },
+  {
+   "key": "Loading",
+   "value": "Učitavanje"
+  },
+  {
+   "key": "Mahjong",
+   "value": "Madžong"
+  },
+  {
+   "key": "Manual",
+   "value": "Ručno"
+  },
+  {
+   "key": "Maya",
+   "value": "Maje"
+  },
+  {
+   "key": "Medium",
+   "value": "Srednji"
+  },
+  {
+   "key": "Medium x2",
+   "value": "Srednji x2"
+  },
+  {
+   "key": "Medium x3",
+   "value": "Srednji x3"
+  },
+  {
+   "key": "Mode:",
+   "value": "Režim:"
+  },
+  {
+   "key": "Music:",
+   "value": "Muzika:"
+  },
+  {
+   "key": "Neo",
+   "value": "Neo"
+  },
+  {
+   "key": "New Year",
+   "value": "Nova godina"
+  },
+  {
+   "key": "No Music",
+   "value": "Bez muzike"
+  },
+  {
+   "key": "Off",
+   "value": "Isklj."
+  },
+  {
+   "key": "Pirates",
+   "value": "Pirati"
+  },
+  {
+   "key": "Play again",
+   "value": "Igraj ponovo"
+  },
+  {
+   "key": "Possible moves:",
+   "value": "Mogući potezi:"
+  },
+  {
+   "key": "Relaxing",
+   "value": "Opušteno"
+  },
+  {
+   "key": "Retry",
+   "value": "Pokušaj ponovo"
+  },
+  {
+   "key": "Robot",
+   "value": "Robot"
+  },
+  {
+   "key": "Room",
+   "value": "Soba"
+  },
+  {
+   "key": "New Year's Eve",
+   "value": "Doček Nove godine"
+  },
+  {
+   "key": "Room Cubemap",
+   "value": "Panorama sobe"
+  },
+  {
+   "key": "Scene:",
+   "value": "Scena:"
+  },
+  {
+   "key": "SETTINGS",
+   "value": "PODEŠAVANJA"
+  },
+  {
+   "key": "Shield",
+   "value": "Štit"
+  },
+  {
+   "key": "Shisen-Sho",
+   "value": "Šisen-šo"
+  },
+  {
+   "key": "Shisen-Sho with gravity",
+   "value": "Šisen-šo sa gravitacijom"
+  },
+  {
+   "key": "Slight",
+   "value": "Umereno"
+  },
+  {
+   "key": "Small",
+   "value": "Mali"
+  },
+  {
+   "key": "Small x2",
+   "value": "Mali x2"
+  },
+  {
+   "key": "Small x3",
+   "value": "Mali x3"
+  },
+  {
+   "key": "Strong",
+   "value": "Jako"
+  },
+  {
+   "key": "The Turtle",
+   "value": "Kornjača"
+  },
+  {
+   "key": "Tile theme:",
+   "value": "Stil pločica:"
+  },
+  {
+   "key": "Tiles to remove:",
+   "value": "Uklonjene pločice:"
+  },
+  {
+   "key": "Try another seed",
+   "value": "Nova podela"
+  },
+  {
+   "key": "VICTORY",
+   "value": "POBEDA"
+  },
+  {
+   "key": "Weak",
+   "value": "Slabo"
+  },
+  {
+   "key": "about_text",
+   "value": "Verzija {version}\\nPrerada igre OGS Mahjong 1.0 tima OpenGameStudio.\\n\\nAutori:\\nIvan \"KaiSD\" Korystin, Michael \"kornerr\" Kapelko\\n\\nPrvobitni tim igre OGS Mahjong:\\nHvala Antonu Černovu (Anton Chernov) i Timuru Malikinu (Timur Malikin) na 3D modelima.\\n\\nMuzika: Kevin MacLeod (CC BY 4.0)\\nZvuk: junggle, Wolfsinger, FreqMan (CC BY 4.0), KorgMS2000B\\nNapravljeno uz Qenesis 0.5, Haxe i Heaps.\\n\\nKod: MIT. Originalni sadržaj: CC BY 4.0.\\nSadržaj trećih strana zadržava svoje licence.\\n\\nPrivatnost: igra ne prikuplja lične podatke. Podešavanja, statistika i rasporedi ostaju na tvom uređaju."
+  },
+  {
+   "key": "NEW VERSION AVAILABLE",
+   "value": "DOSTUPNA JE NOVA VERZIJA"
+  },
+  {
+   "key": "Version (0) is available. You have version (1).",
+   "value": "Dostupna je verzija (0). Imaš verziju (1)."
+  },
+  {
+   "key": "Download",
+   "value": "Preuzmi"
+  },
+  {
+   "key": "Later",
+   "value": "Kasnije"
+  },
+  {
+   "key": "Layout creator",
+   "value": "Uređivač rasporeda"
+  },
+  {
+   "key": "New layout",
+   "value": "Novi raspored"
+  },
+  {
+   "key": "Untitled layout",
+   "value": "Raspored bez naziva"
+  },
+  {
+   "key": "Tool: Place",
+   "value": "Postavi"
+  },
+  {
+   "key": "Tool: Remove",
+   "value": "Ukloni"
+  },
+  {
+   "key": "Clear",
+   "value": "Očisti"
+  },
+  {
+   "key": "Tiles:",
+   "value": "Pločice:"
+  },
+  {
+   "key": "Play",
+   "value": "Igraj"
+  },
+  {
+   "key": "Save",
+   "value": "Sačuvaj"
+  },
+  {
+   "key": "SAVE LAYOUT",
+   "value": "SAČUVAJ RASPORED"
+  },
+  {
+   "key": "My Layouts",
+   "value": "Moji rasporedi"
+  },
+  {
+   "key": "Import layout",
+   "value": "Uvezi raspored"
+  },
+  {
+   "key": "Layout preview",
+   "value": "Pregled rasporeda"
+  },
+  {
+   "key": "Save a copy",
+   "value": "Sačuvaj kopiju"
+  },
+  {
+   "key": "Edit geometry",
+   "value": "Izmeni oblik"
+  },
+  {
+   "key": "This opens a new draft with the same tile positions. The game will deal tiles using the current difficulty rules.",
+   "value": "Otvara se novi nacrt sa istim položajima pločica. Igra će podeliti pločice prema trenutno izabranoj težini."
+  },
+  {
+   "key": "Could not open the layout. (0)",
+   "value": "Nije moguće otvoriti raspored. (0)"
+  },
+  {
+   "key": "Save As...",
+   "value": "Sačuvaj kao..."
+  },
+  {
+   "key": "Export layout...",
+   "value": "Izvezi raspored..."
+  },
+  {
+   "key": "Share layout...",
+   "value": "Podeli raspored..."
+  },
+  {
+   "key": "Share layout",
+   "value": "Podeli raspored"
+  },
+  {
+   "key": "Share",
+   "value": "Podeli"
+  },
+  {
+   "key": "Paste code...",
+   "value": "Nalepi kod..."
+  },
+  {
+   "key": "Layout code copied.",
+   "value": "Kod rasporeda je kopiran."
+  },
+  {
+   "key": "Share link",
+   "value": "Podeli vezu"
+  },
+  {
+   "key": "Share code",
+   "value": "Podeli kod"
+  },
+  {
+   "key": "Copy link",
+   "value": "Kopiraj vezu"
+  },
+  {
+   "key": "Scan with another device.",
+   "value": "Skeniraj drugim uređajem."
+  },
+  {
+   "key": "This layout link is too long for a QR code.",
+   "value": "Veza je predugačka za QR kod."
+  },
+  {
+   "key": "Layout link copied.",
+   "value": "Veza do rasporeda je kopirana."
+  },
+  {
+   "key": "The text could not be copied.",
+   "value": "Nije moguće kopirati tekst."
+  },
+  {
+   "key": "The layout could not be shared. (0)",
+   "value": "Nije moguće podeliti raspored. (0)"
+  },
+  {
+   "key": "The layout code is too large.",
+   "value": "Kod rasporeda je prevelik."
+  },
+  {
+   "key": "Invalid layout code or link.",
+   "value": "Neispravan kod ili veza za raspored."
+  },
+  {
+   "key": "SAVE LAYOUT AS",
+   "value": "SAČUVAJ RASPORED KAO"
+  },
+  {
+   "key": "Save a new board in My Layouts.",
+   "value": "Sačuvaj novu tablu u odeljku Moji rasporedi."
+  },
+  {
+   "key": "Layout saved.",
+   "value": "Raspored je sačuvan."
+  },
+  {
+   "key": "No saved layouts yet.",
+   "value": "Još nema sačuvanih rasporeda."
+  },
+  {
+   "key": "(0) tiles",
+   "value": "Broj pločica: (0)"
+  },
+  {
+   "key": "(0) tiles. An even number is required to play.",
+   "value": "Broj pločica: (0). Za igru je potreban paran broj."
+  },
+  {
+   "key": "This layout has no tiles.",
+   "value": "Ovaj raspored nema pločica."
+  },
+  {
+   "key": "Previous",
+   "value": "Prethodno"
+  },
+  {
+   "key": "Next",
+   "value": "Sledeće"
+  },
+  {
+   "key": "Edit",
+   "value": "Izmeni"
+  },
+  {
+   "key": "Rename",
+   "value": "Preimenuj"
+  },
+  {
+   "key": "RENAME LAYOUT",
+   "value": "PREIMENUJ RASPORED"
+  },
+  {
+   "key": "The layout was not renamed: (0)",
+   "value": "Nije moguće preimenovati raspored. (0)"
+  },
+  {
+   "key": "Delete",
+   "value": "Obriši"
+  },
+  {
+   "key": "Delete \"(0)\" from My Layouts?",
+   "value": "Obrisati \"(0)\" iz odeljka Moji rasporedi?"
+  },
+  {
+   "key": "The layout was not deleted: (0)",
+   "value": "Nije moguće obrisati raspored. (0)"
+  },
+  {
+   "key": "Discard",
+   "value": "Odbaci"
+  },
+  {
+   "key": "Discard unsaved changes to the current layout?",
+   "value": "Odbaciti nesačuvane izmene ovog rasporeda?"
+  },
+  {
+   "key": "Export",
+   "value": "Izvezi"
+  },
+  {
+   "key": "The layout was not exported: (0)",
+   "value": "Nije moguće izvesti raspored. (0)"
+  },
+  {
+   "key": "Name:",
+   "value": "Naziv:"
+  },
+  {
+   "key": "OK",
+   "value": "U redu"
+  },
+  {
+   "key": "Exit",
+   "value": "Izađi"
+  },
+  {
+   "key": "Back to editor",
+   "value": "Nazad na uređivanje"
+  },
+  {
+   "key": "The layout has unsaved changes. Exit anyway?",
+   "value": "Ima nesačuvanih izmena. Ipak izaći?"
+  },
+  {
+   "key": "Place some tiles first.",
+   "value": "Prvo postavi nekoliko pločica."
+  },
+  {
+   "key": "The layout has (0) tiles. Tiles are removed in pairs, so add or remove one to play it.",
+   "value": "Broj pločica: (0). Pločice se uklanjaju u paru. Dodaj ili ukloni jednu za igru."
+  },
+  {
+   "key": "Saving layouts needs the desktop or the web version of the game.",
+   "value": "Za čuvanje rasporeda koristi verziju za računar ili veb."
+  },
+  {
+   "key": "The layout is saved to res/qenomj/layouts in the game's folder.",
+   "value": "Raspored se čuva u res/qenomj/layouts u fascikli igre."
+  },
+  {
+   "key": "The layout file is downloaded. Put it into res/qenomj/layouts to add it to the game.",
+   "value": "Premesti preuzetu datoteku u res/qenomj/layouts da dodaš raspored u igru."
+  },
+  {
+   "key": "Enter a name for the layout.",
+   "value": "Unesi naziv rasporeda."
+  },
+  {
+   "key": "A layout file \"(0)\" exists already. Press Save again to replace it.",
+   "value": "Datoteka \"(0)\" već postoji. Ponovo izaberi Sačuvaj da je zameniš."
+  },
+  {
+   "key": "The layout was not saved: (0)",
+   "value": "Nije moguće sačuvati raspored. (0)"
+  },
+  {
+   "key": "Saved to (0).",
+   "value": "Sačuvano u (0)."
+  },
+  {
+   "key": "Downloaded (0).",
+   "value": "Preuzeto: (0)."
+  },
+  {
+   "key": "Tool: Camera",
+   "value": "Kamera"
+  },
+  {
+   "key": "Statistics",
+   "value": "Statistika"
+  },
+  {
+   "key": "MATCH STATISTICS",
+   "value": "STATISTIKA PARTIJE"
+  },
+  {
+   "key": "STATISTICS",
+   "value": "STATISTIKA"
+  },
+  {
+   "key": "Result:",
+   "value": "Ishod:"
+  },
+  {
+   "key": "Tiles removed:",
+   "value": "Uklonjene pločice:"
+  },
+  {
+   "key": "Moves made:",
+   "value": "Broj poteza:"
+  },
+  {
+   "key": "Hints used:",
+   "value": "Korišćeni nagoveštaji:"
+  },
+  {
+   "key": "Undos used:",
+   "value": "Poništeni potezi:"
+  },
+  {
+   "key": "Time:",
+   "value": "Vreme:"
+  },
+  {
+   "key": "Seed:",
+   "value": "Početna vrednost:"
+  },
+  {
+   "key": "Victory",
+   "value": "Pobeda"
+  },
+  {
+   "key": "Failure",
+   "value": "Poraz"
+  },
+  {
+   "key": "Screenshot",
+   "value": "Snimak ekrana"
+  },
+  {
+   "key": "About",
+   "value": "O igri"
+  },
+  {
+   "key": "LICENSES",
+   "value": "LICENCE"
+  },
+  {
+   "key": "Close",
+   "value": "Zatvori"
+  },
+  {
+   "key": "All layouts",
+   "value": "Svi rasporedi"
+  },
+  {
+   "key": "Date",
+   "value": "Datum"
+  },
+  {
+   "key": "Layout",
+   "value": "Raspored"
+  },
+  {
+   "key": "Difficulty",
+   "value": "Težina"
+  },
+  {
+   "key": "Result",
+   "value": "Ishod"
+  },
+  {
+   "key": "Tiles removed",
+   "value": "Uklonjeno"
+  },
+  {
+   "key": "Time",
+   "value": "Vreme"
+  },
+  {
+   "key": "Hints",
+   "value": "Nagoveštaji"
+  },
+  {
+   "key": "Undos",
+   "value": "Poništeno"
+  },
+  {
+   "key": "Matches:",
+   "value": "Partije:"
+  },
+  {
+   "key": "Victories:",
+   "value": "Pobede:"
+  },
+  {
+   "key": "Best time:",
+   "value": "Najbolje vreme:"
+  },
+  {
+   "key": "No finished matches here yet.",
+   "value": "Još nema završenih partija."
+  },
+  {
+   "key": "Screenshots need the desktop or the web version of the game.",
+   "value": "Za snimke ekrana koristi verziju za računar ili veb."
+  },
+  {
+   "key": "Choose where to share the screenshot.",
+   "value": "Izaberi gde želiš da podeliš snimak ekrana."
+  },
+  {
+   "key": "The screenshot was not shared: (0)",
+   "value": "Nije moguće podeliti snimak ekrana. (0)"
+  },
+  {
+   "key": "The screenshot was not saved: (0)",
+   "value": "Nije moguće sačuvati snimak ekrana. (0)"
+  },
+  {
+   "key": "Undo",
+   "value": "Poništi"
+  },
+  {
+   "key": "Game code:",
+   "value": "Kod partije:"
+  },
+  {
+   "key": "Copy code",
+   "value": "Kopiraj kod"
+  },
+  {
+   "key": "The code (0) was copied.",
+   "value": "Kod (0) je kopiran."
+  },
+  {
+   "key": "The code could not be copied.",
+   "value": "Nije moguće kopirati kod."
+  },
+  {
+   "key": "Start from code...",
+   "value": "Pokreni pomoću koda..."
+  },
+  {
+   "key": "START FROM CODE",
+   "value": "POKRENI POMOĆU KODA"
+  },
+  {
+   "key": "Enter a game code or a layout code. Links also work.",
+   "value": "Unesi kod partije ili rasporeda. Može i veza."
+  },
+  {
+   "key": "Copy game code",
+   "value": "Kopiraj kod partije"
+  },
+  {
+   "key": "Game code",
+   "value": "Kod partije"
+  },
+  {
+   "key": "Layout code",
+   "value": "Kod rasporeda"
+  },
+  {
+   "key": "Could not open the link or code. (0)",
+   "value": "Nije moguće otvoriti vezu ili kod. (0)"
+  },
+  {
+   "key": "The link or code is too large.",
+   "value": "Veza ili kod premašuje ograničenje."
+  },
+  {
+   "key": "The challenge code is too large.",
+   "value": "Kod izazova je prevelik."
+  },
+  {
+   "key": "Invalid challenge code or link.",
+   "value": "Neispravan kod ili veza za izazov."
+  },
+  {
+   "key": "Invalid challenge grid.",
+   "value": "Neispravna mreža izazova."
+  },
+  {
+   "key": "Unsupported challenge format version.",
+   "value": "Verzija formata izazova nije podržana."
+  },
+  {
+   "key": "Unsupported challenge generation version.",
+   "value": "Verzija generatora izazova nije podržana."
+  },
+  {
+   "key": "There is no text to paste.",
+   "value": "Nema teksta za lepljenje."
+  },
+  {
+   "key": "Start",
+   "value": "Pokreni"
+  },
+  {
+   "key": "Paste",
+   "value": "Nalepi"
+  },
+  {
+   "key": "This is not a game code. Check it and try again.",
+   "value": "Kod partije nije ispravan. Proveri ga i pokušaj ponovo."
+  },
+  {
+   "key": "This layout is not on this device. Save it from its layout code first.",
+   "value": "Raspored nije na ovom uređaju. Prvo ga sačuvaj pomoću koda rasporeda."
+  },
+  {
+   "key": "The layout is damaged or is not supported.",
+   "value": "Raspored je oštećen ili nije podržan."
+  },
+  {
+   "key": "Unknown error.",
+   "value": "Nepoznata greška."
+  },
+  {
+   "key": "Invalid QMJL checksum",
+   "value": "Podaci o rasporedu su oštećeni ili nepotpuni."
+  },
+  {
+   "key": "Invalid QMJL payload length",
+   "value": "Podaci o rasporedu su oštećeni ili nepotpuni."
+  },
+  {
+   "key": "Truncated QMJL payload",
+   "value": "Podaci o rasporedu su oštećeni ili nepotpuni."
+  },
+  {
+   "key": "Unsupported QMJL version",
+   "value": "Verzija formata rasporeda nije podržana."
+  },
+  {
+   "key": "Unknown QMJL flags",
+   "value": "Verzija formata rasporeda nije podržana."
+  },
+  {
+   "key": "Unsupported KMahjongg map version",
+   "value": "Verzija formata KMahjongg nije podržana."
+  },
+  {
+   "key": "QMJL text length is outside the allowed bounds",
+   "value": "Naziv je predugačak."
+  },
+  {
+   "key": "QMJL UTF-8 length is outside the allowed bounds",
+   "value": "Naziv je predugačak."
+  },
+  {
+   "key": "Invalid layout name",
+   "value": "Ovaj naziv se ne može koristiti."
+  },
+  {
+   "key": "Invalid QMJL Unicode text",
+   "value": "Ovaj naziv se ne može koristiti."
+  },
+  {
+   "key": "Layout has no tiles",
+   "value": "Ovaj raspored nema pločica."
+  },
+  {
+   "key": "Layout has too many tiles",
+   "value": "Raspored ima previše pločica."
+  },
+  {
+   "key": "Invalid QMJL dimensions or tile count",
+   "value": "Raspored je prevelik."
+  },
+  {
+   "key": "QMJL payload exceeds the size limit",
+   "value": "Raspored je prevelik."
+  },
+  {
+   "key": "Unsupported layout rule set",
+   "value": "Raspored zahteva pravila koja igra nema."
+  },
+  {
+   "key": "Unsupported layout tile face",
+   "value": "Raspored sadrži pločice koje igra nema."
+  },
+  {
+   "key": "Layout file is too large",
+   "value": "Datoteka je prevelika."
+  },
+  {
+   "key": "The layout file could not be opened",
+   "value": "Nije moguće otvoriti datoteku."
+  },
+  {
+   "key": "The layout file could not be read",
+   "value": "Nije moguće pročitati datoteku."
+  },
+  {
+   "key": "The layout file could not be written",
+   "value": "Nije moguće upisati datoteku."
+  },
+  {
+   "key": "A file with that name already exists",
+   "value": "Datoteka sa tim nazivom već postoji."
+  },
+  {
+   "key": "A layout file picker is already open",
+   "value": "Drugi prozor za izbor datoteke je još otvoren."
+  },
+  {
+   "key": "Another file choice is still open.",
+   "value": "Drugi prozor za izbor datoteke je još otvoren."
+  },
+  {
+   "key": "The layout file picker could not be opened",
+   "value": "Trenutno nije moguće izabrati datoteku. Pokušaj ponovo."
+  },
+  {
+   "key": "The file picker cannot be shown now.",
+   "value": "Trenutno nije moguće izabrati datoteku. Pokušaj ponovo."
+  },
+  {
+   "key": "The share sheet cannot be shown.",
+   "value": "Nije moguće otvoriti prozor za deljenje. Pokušaj ponovo."
+  },
+  {
+   "key": "The local layout could not be found.",
+   "value": "Raspored više nije u odeljku Moji rasporedi."
+  },
+  {
+   "key": "The local layout library could not be read.",
+   "value": "Nije moguće pročitati odeljak Moji rasporedi."
+  },
+  {
+   "key": "The local layout library could not be written.",
+   "value": "Nije moguće sačuvati Moje rasporede na ovom uređaju."
+  },
+  {
+   "key": "The local layout library uses an unsupported version.",
+   "value": "Rasporedi su sačuvani u drugoj verziji igre."
+  },
+  {
+   "key": "Save your progress before exiting?",
+   "value": "Sačuvati napredak pre izlaska?"
+  },
+  {
+   "key": "Save and exit",
+   "value": "Sačuvaj i izađi"
+  },
+  {
+   "key": "Exit without saving",
+   "value": "Izađi bez čuvanja"
+  },
+  {
+   "key": "Cancel",
+   "value": "Otkaži"
+  },
+  {
+   "key": "Could not save your progress.",
+   "value": "Nije moguće sačuvati napredak."
+  },
+  {
+   "key": "Previous track",
+   "value": "Prethodna numera"
+  },
+  {
+   "key": "Play music",
+   "value": "Pusti muziku"
+  },
+  {
+   "key": "Stop music",
+   "value": "Zaustavi muziku"
+  },
+  {
+   "key": "Next track",
+   "value": "Sledeća numera"
+  },
+  {
+   "key": "X-shaped",
+   "value": "Oblik slova X"
+  },
+  {
+   "key": "Alien",
+   "value": "Vanzemaljac"
+  },
+  {
+   "key": "Arena",
+   "value": "Arena"
+  },
+  {
+   "key": "Arrow",
+   "value": "Strela"
+  },
+  {
+   "key": "Atlantis",
+   "value": "Atlantida"
+  },
+  {
+   "key": "Balance",
+   "value": "Ravnoteža"
+  },
+  {
+   "key": "Bicycle",
+   "value": "Bicikl"
+  },
+  {
+   "key": "Butterfly",
+   "value": "Leptir"
+  },
+  {
+   "key": "Castle",
+   "value": "Zamak"
+  },
+  {
+   "key": "Cat",
+   "value": "Mačka"
+  },
+  {
+   "key": "Chains",
+   "value": "Lanci"
+  },
+  {
+   "key": "Checkered",
+   "value": "Šahovnica"
+  },
+  {
+   "key": "Chip",
+   "value": "Čip"
+  },
+  {
+   "key": "Crab",
+   "value": "Rak"
+  },
+  {
+   "key": "Dog",
+   "value": "Pas"
+  },
+  {
+   "key": "Dragon",
+   "value": "Zmaj"
+  },
+  {
+   "key": "Eagle",
+   "value": "Orao"
+  },
+  {
+   "key": "Eye",
+   "value": "Oko"
+  },
+  {
+   "key": "Girl",
+   "value": "Devojka"
+  },
+  {
+   "key": "Grail",
+   "value": "Gral"
+  },
+  {
+   "key": "Grid",
+   "value": "Mreža"
+  },
+  {
+   "key": "Key",
+   "value": "Ključ"
+  },
+  {
+   "key": "Mask",
+   "value": "Maska"
+  },
+  {
+   "key": "Maze",
+   "value": "Lavirint"
+  },
+  {
+   "key": "Penta",
+   "value": "Penta"
+  },
+  {
+   "key": "Pyramid",
+   "value": "Piramida"
+  },
+  {
+   "key": "Rocket",
+   "value": "Raketa"
+  },
+  {
+   "key": "Star",
+   "value": "Zvezda"
+  },
+  {
+   "key": "Star Ship",
+   "value": "Svemirski brod"
+  },
+  {
+   "key": "Swirl",
+   "value": "Vrtlog"
+  },
+  {
+   "key": "Temple",
+   "value": "Hram"
+  },
+  {
+   "key": "The Door",
+   "value": "Vrata"
+  },
+  {
+   "key": "Theatre",
+   "value": "Pozorište"
+  },
+  {
+   "key": "The bug",
+   "value": "Buba"
+  },
+  {
+   "key": "Tomb",
+   "value": "Grobnica"
+  },
+  {
+   "key": "Tower",
+   "value": "Kula"
+  },
+  {
+   "key": "Volcano",
+   "value": "Vulkan"
+  },
+  {
+   "key": "Well",
+   "value": "Bunar"
+  }
+ ]
+}
