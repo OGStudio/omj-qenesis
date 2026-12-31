@@ -16,7 +16,7 @@ theme and the music track *East River* are available only in the full game.
 
 ## Run from source
 
-Use a Qenesis SDK that includes `qbt automate`. Add its `bin` directory
+Use a Qenesis SDK that includes `qbt`. Add its `bin` directory
 to your `PATH` and run one of these commands from the repository root.
 
 ```sh
